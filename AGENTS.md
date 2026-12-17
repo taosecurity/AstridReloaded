@@ -8,6 +8,8 @@
    - `sfmod.json` is the [sf-mod-build](https://github.com/taosecurity/sf-mod-build) project file. In this repo it is used only to check that the scripts compile.
    - `LICENSE` says which parts are MIT (Richard's work) and which stay Agripnus's.
 
+   - Some YAML paths are up to 183 characters long. Clone into a short folder, such as `C:\Users\<name>\Documents\GitHub\AstridReloaded`, or Windows' 260-character path limit stops git from writing those files. Running `git config --global core.longpaths true` before cloning also works.
+
 3. **What this repo can't do.** It can't rebuild the release zip. The plugin isn't built from source: it is Agripnus's plugin, fixed and expanded in place. Her voice files, face textures, and models aren't in the repo either. To get the plugin and archives, download the release zip.
 
 4. **Prerequisites for the compile check.** You need Windows, Starfield on Steam with the **Starfield Creation Kit** installed (it provides `Tools\Papyrus Compiler\PapyrusCompiler.exe` and the game's script sources in `Tools\ContentResources.zip`), Git Bash, and [sf-mod-build](https://github.com/taosecurity/sf-mod-build/releases) 0.8.1 or later.
