@@ -52,7 +52,7 @@ Astrid Reloaded fixes and improves these parts of the original mod.
 - **More variety.** Six of her unused recordings now play in her follow, wait, and gift lines.
 - **Subtitle punctuation.** Four of her subtitles had punctuation slips. These included a missing comma in "Attracted to trouble, huh?" and three misplaced commas, in her Paradiso welcome, her "flawless assassin chic" line, and her question about what you saw in her. Only the punctuation changed, so the subtitles still match her voice.
 - **Crew skills.** Her original custom Dueling skill (six times melee damage) is removed. She has Concealment 1, Stealth 2, Pistol Certification 1, and Theft 1. This is now similar to vanilla elite crew such as Gideon Aker or Betty Howser.
-- **Cleaner plugin.** Paradiso is no longer edited. Her placed reference keeps its Paradiso location. A stray override on Amelia Earhart's crime list is gone. Companion reactions are rebuilt from current game data. Leftover records of the old persuasion are removed. Typos are fixed. The unused `BlueprintShips-Starfield.esm` master is removed.
+- **Cleaner plugin.** Paradiso's location record is no longer edited. Her placed reference keeps its Paradiso location. A stray override on Amelia Earhart's crime list is gone. Companion reactions are rebuilt from current game data. Leftover records of the old persuasion are removed. Typos are fixed. The unused `BlueprintShips-Starfield.esm` master is removed.
 
 ## Tested game version, potential issues, and help needed
 
@@ -61,7 +61,7 @@ It was built and checked against Starfield 1.16.244 (Steam), and tested in game.
 - **The Gang's All Here.** With **The Gang's All Here**, its single-commenter setting is off for those 8 events.
 - **Estelle Vincent Companion.** With **Estelle Vincent Companion** (either version), Estelle doesn't react to Arrival, HealCompanion, ShipBoardingOther, and UseStarbornPower.
 
-Either load those mods after `AstridCrew.esm`, such that Astrid makes no comments on those 8 events, or make a small merge patch for your own load order with `sf-mod-check patch`.
+Either load those mods after `AstridCrew.esm`, such that Astrid makes no comments on those 8 events, or make a small merge patch for your own load order with the `patch` command of [sf-mod-check](https://github.com/taosecurity/sf-mod-check/releases).
 
 ## Adding to or removing from a save
 

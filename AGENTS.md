@@ -3,7 +3,7 @@
 1. **Purpose.** Astrid Reloaded is a Starfield mod that adds Astrid, a recruitable elite crew member, to Paradiso. It rebuilds and expands Agripnus's [New Unique Crew - Astrid](https://www.nexusmods.com/starfield/mods/8209), with his permission. This repo holds its source. Players install the built zip from https://www.nexusmods.com/starfield/mods/19040, from Bethesda Creations, or from this repo's Releases page, and don't need anything here. `README.md` describes the mod for players.
 
 2. **Layout.**
-   - `scripts/` holds the Papyrus source (`.psc`) of the seven scripts the mod adds or changes. Three are new (`AstridCrimeResponseScript`, `AstridPrisonerScript` and `AstridPrisonerInfoScript`). Four replace Agripnus's fragment scripts in `scripts/Fragments/`. No Bethesda script source is included.
+   - `scripts/` holds the Papyrus source (`.psc`) of the seven scripts the mod adds or changes. Five are new: `AstridCrimeResponseScript`, `AstridPrisonerScript`, `AstridPrisonerInfoScript`, and the fragments `TIF_CREW_EliteCrew_Astrid_Favor` and `TIF_CREW_EliteCrew_Astrid_Persuade`, which sit on dialogue the mod adds. Two replace Agripnus's fragment scripts: `SF_CREW_EliteCrew_Astrid_Di_0200088F` (dismiss) and `TIF_CREW_EliteCrew_Astrid_020008C9` (hire). No Bethesda script source is included.
    - `src/AstridCrew/` is the Spriggit YAML of the released plugin `AstridCrew.esm`, one file per record. It's for reading and comparing. Nothing builds from it.
    - `sfmod.json` is the [sf-mod-build](https://github.com/taosecurity/sf-mod-build) project file. In this repo it is used only to check that the scripts compile.
    - `LICENSE` says which parts are MIT (Richard's work) and which stay Agripnus's.
