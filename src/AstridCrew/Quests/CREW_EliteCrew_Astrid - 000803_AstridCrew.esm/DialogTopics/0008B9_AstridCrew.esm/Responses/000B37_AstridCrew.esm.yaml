@@ -1,0 +1,14 @@
+FormKey: 000B37:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 9602704
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's just say I'm on the lookout for skilled individuals who can handle themselves in sticky situations.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

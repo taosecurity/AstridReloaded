@@ -1,0 +1,22 @@
+FormKey: 000A40:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA84E:Starfield.esm
+  WEMFile: 4763297
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Your sympathy warms my heart. It's almost as touching as my fictional childhood.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 450
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

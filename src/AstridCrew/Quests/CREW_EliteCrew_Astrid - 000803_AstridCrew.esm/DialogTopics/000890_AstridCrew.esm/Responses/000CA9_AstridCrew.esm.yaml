@@ -1,0 +1,17 @@
+FormKey: 000CA9:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5718478
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Another outing, another spacesuit, another fashion compromise.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

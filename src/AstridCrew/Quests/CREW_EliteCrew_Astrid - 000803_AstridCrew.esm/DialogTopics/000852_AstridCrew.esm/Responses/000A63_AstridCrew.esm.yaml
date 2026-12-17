@@ -1,0 +1,14 @@
+FormKey: 000A63:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 15585230
+  ResponseText:
+    TargetLanguage: English
+    Value: Why go through all this effort for one man?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

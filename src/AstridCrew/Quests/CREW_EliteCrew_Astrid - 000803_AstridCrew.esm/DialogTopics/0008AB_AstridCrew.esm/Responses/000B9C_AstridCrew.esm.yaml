@@ -1,0 +1,16 @@
+FormKey: 000B9C:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BA2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13821087
+  ResponseText:
+    TargetLanguage: English
+    Value: The shield's offline!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

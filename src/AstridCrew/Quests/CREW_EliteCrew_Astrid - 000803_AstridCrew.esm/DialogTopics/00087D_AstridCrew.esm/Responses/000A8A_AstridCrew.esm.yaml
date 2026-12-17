@@ -1,0 +1,19 @@
+FormKey: 000A8A:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000A8D:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 7920028
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Ah, the interrogation room. I must've taken a wrong turn.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

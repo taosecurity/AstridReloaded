@@ -1,0 +1,14 @@
+FormKey: 000A78:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 10468878
+  ResponseText:
+    TargetLanguage: English
+    Value: You want me to be your accomplice in a suicide mission?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

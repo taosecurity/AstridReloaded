@@ -1,0 +1,19 @@
+FormKey: 000AA2:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AA5:AstridCrew.esm
+Responses:
+- Emotion: 0C8671:Starfield.esm
+  WEMFile: 9787155
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 3.233334
+  ResponseText:
+    TargetLanguage: English
+    Value: I'll be sure to pack my thermals and anti-frost sarcasm next time.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,21 @@
+FormKey: 000A20:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000A1E:AstridCrew.esm
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 1009437
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Get to it.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

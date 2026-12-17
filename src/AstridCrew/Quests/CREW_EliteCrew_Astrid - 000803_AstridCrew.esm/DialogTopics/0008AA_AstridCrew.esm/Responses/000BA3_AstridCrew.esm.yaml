@@ -1,0 +1,16 @@
+FormKey: 000BA3:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BAD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5514710
+  ResponseText:
+    TargetLanguage: English
+    Value: Weapon's good to go!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,14 @@
+FormKey: 000A3D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 11242118
+  ResponseText:
+    TargetLanguage: English
+    Value: That's terrible. I'm sorry you had to go through that.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C49:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1747158
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Do I look like a walking bag to you?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

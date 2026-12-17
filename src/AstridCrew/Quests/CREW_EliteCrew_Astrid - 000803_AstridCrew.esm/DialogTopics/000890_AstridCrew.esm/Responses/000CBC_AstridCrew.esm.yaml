@@ -1,0 +1,20 @@
+FormKey: 000CBC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9108982
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 7.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Nature in all its glory. I'll be over here, appreciating it from a distance.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

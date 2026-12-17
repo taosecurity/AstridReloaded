@@ -1,0 +1,19 @@
+FormKey: 000AB4:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AB1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4152382
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Shoot first, ask questions later.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

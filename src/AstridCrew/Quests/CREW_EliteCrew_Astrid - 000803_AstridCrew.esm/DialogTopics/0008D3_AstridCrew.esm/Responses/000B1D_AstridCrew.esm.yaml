@@ -1,0 +1,14 @@
+FormKey: 000B1D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 3964780
+  ResponseText:
+    TargetLanguage: English
+    Value: I'd like to know more about the killing part of your whole process.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

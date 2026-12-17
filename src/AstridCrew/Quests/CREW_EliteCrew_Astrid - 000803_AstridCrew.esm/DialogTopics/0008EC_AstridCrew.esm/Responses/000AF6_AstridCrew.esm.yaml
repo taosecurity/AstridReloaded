@@ -1,0 +1,14 @@
+FormKey: 000AF6:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 8300218
+  ResponseText:
+    TargetLanguage: English
+    Value: I know you're not a follower, but I need you to stay close.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

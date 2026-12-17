@@ -1,0 +1,25 @@
+FormKey: 000B80:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B7D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9002867
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Don't linger too long, I don't want people here to get the wrong idea.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsCurrentLocationConditionData
+    FirstParameter: 010DFB:Starfield.esm
+  ComparisonValue: 1
+StartScenePhase: ''
+SubtitlePriority: Low

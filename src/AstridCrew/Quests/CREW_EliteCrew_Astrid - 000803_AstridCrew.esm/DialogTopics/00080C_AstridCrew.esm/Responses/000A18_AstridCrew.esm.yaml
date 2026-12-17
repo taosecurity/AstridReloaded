@@ -1,0 +1,19 @@
+FormKey: 000A18:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000A16:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 6419843
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I'll entertain your nosiness.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

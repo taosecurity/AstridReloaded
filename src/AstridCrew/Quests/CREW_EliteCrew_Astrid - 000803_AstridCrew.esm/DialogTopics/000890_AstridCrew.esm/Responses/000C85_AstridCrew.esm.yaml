@@ -1,0 +1,17 @@
+FormKey: 000C85:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 8089875
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: The possibilities here are endless, and the city is my stage.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C14:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C16:AstridCrew.esm
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 10621009
+  EmotionOut: 9.500001
+  ResponseText:
+    TargetLanguage: English
+    Value: We've got a tail.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

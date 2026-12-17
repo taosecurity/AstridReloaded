@@ -1,0 +1,16 @@
+FormKey: 000BCA:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BCE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9712043
+  ResponseText:
+    TargetLanguage: English
+    Value: Their weapon's busted!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,16 @@
+FormKey: 000AAC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AB0:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2245113
+  ResponseText:
+    TargetLanguage: English
+    Value: Another kill to the tally.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

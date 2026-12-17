@@ -1,0 +1,14 @@
+FormKey: 000B3D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 1338597
+  ResponseText:
+    TargetLanguage: English
+    Value: I was only trying to strike up a friendly conversation.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

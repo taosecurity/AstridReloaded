@@ -1,0 +1,8 @@
+FormKey: 000D1F:AstridCrew.esm
+EditorID: AstridCrew_Recruit_Persuade
+Quest: 000803:AstridCrew.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000D20:AstridCrew.esm

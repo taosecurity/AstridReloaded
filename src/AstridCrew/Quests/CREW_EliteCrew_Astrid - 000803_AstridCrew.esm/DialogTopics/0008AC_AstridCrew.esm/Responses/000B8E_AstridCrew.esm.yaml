@@ -1,0 +1,16 @@
+FormKey: 000B8E:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B97:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 8152465
+  ResponseText:
+    TargetLanguage: English
+    Value: Targets acquired!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

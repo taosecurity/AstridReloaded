@@ -1,0 +1,17 @@
+FormKey: 000AF7:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B01:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4409789
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Fine, let's go.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

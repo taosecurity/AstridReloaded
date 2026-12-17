@@ -1,0 +1,18 @@
+FormKey: 00089E:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Detection
+Subtype: NormalToCombat
+SubtypeName: NormalToCombat
+TopicInfoList:
+- 000C10:AstridCrew.esm
+- 000C06:AstridCrew.esm
+- 000C07:AstridCrew.esm
+- 000C08:AstridCrew.esm
+- 000C09:AstridCrew.esm
+- 000C0A:AstridCrew.esm
+- 000C0B:AstridCrew.esm
+- 000C0C:AstridCrew.esm
+- 000C0D:AstridCrew.esm
+- 000C0E:AstridCrew.esm
+- 000C0F:AstridCrew.esm

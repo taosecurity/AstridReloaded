@@ -1,0 +1,20 @@
+FormKey: 000D51:AstridCrew.esm
+FormVersion: 582
+Flags: {}
+Responses:
+- Emotion: None
+  ResponseText:
+    TargetLanguage: English
+    Value: "[Turn in <Global=ASTR_BrigCount> prisoners: <Global=ASTR_BrigPay> credits] They're all yours."
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThan
+  Data:
+    MutagenObjectType: GetGlobalValueConditionData
+    FirstParameter: 000D47:AstridCrew.esm
+  ComparisonValue: 1
+StartScenePhase: ''
+SubtitlePriority: Low

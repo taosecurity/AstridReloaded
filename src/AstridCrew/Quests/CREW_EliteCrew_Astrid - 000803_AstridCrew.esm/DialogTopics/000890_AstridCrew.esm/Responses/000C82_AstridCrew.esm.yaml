@@ -1,0 +1,17 @@
+FormKey: 000C82:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2102899
+  EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Who's our target today? Please tell me it's the president.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

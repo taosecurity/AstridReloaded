@@ -1,0 +1,19 @@
+FormKey: 000AD6:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AD1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15330214
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Here, act impressed.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

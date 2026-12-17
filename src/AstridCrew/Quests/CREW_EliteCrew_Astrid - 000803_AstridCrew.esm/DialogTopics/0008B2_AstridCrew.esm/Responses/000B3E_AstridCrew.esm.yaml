@@ -1,0 +1,18 @@
+FormKey: 000B3E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 12243608
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Do you mind?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

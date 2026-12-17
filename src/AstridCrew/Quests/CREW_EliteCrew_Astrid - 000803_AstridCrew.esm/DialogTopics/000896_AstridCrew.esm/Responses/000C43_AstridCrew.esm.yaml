@@ -1,0 +1,17 @@
+FormKey: 000C43:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C45:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4688222
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Off the leash? Goody.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

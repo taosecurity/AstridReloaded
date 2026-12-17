@@ -1,0 +1,14 @@
+FormKey: 000A66:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 11160272
+  ResponseText:
+    TargetLanguage: English
+    Value: Surely he was smart enough to figure out you weren't a scientist.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

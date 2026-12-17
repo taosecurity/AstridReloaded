@@ -1,0 +1,14 @@
+FormKey: 000A48:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 12606241
+  ResponseText:
+    TargetLanguage: English
+    Value: Freelancing, huh? That's a bold move. Why take the risk?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

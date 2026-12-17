@@ -1,0 +1,16 @@
+FormKey: 000B89:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13388542
+  ResponseText:
+    TargetLanguage: English
+    Value: They thought they could take us, they thought wrong.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

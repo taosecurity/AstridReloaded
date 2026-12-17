@@ -1,0 +1,33 @@
+FormKey: 000A55:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 4728711
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 8.3
+  ResponseText:
+    TargetLanguage: English
+    Value: That's the thing, I did. But how was I supposed to know that bitch Masako had a chip installed in her son's heart, ready to trip every alarm in the complex if it ever stopped beating?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 4728712
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 8.3
+  ResponseText:
+    TargetLanguage: English
+    Value: The lengths this woman goes to fuck the little guy over. It's infuriating.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000889:AstridCrew.esm
+INTV: 0x04000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 100
+StartScenePhase: QUESTION PHASE
+SubtitlePriority: Low

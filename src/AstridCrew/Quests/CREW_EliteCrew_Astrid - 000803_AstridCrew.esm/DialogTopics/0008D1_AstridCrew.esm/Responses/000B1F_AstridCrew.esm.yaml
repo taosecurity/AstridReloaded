@@ -1,0 +1,14 @@
+FormKey: 000B1F:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 8961510
+  ResponseText:
+    TargetLanguage: English
+    Value: What exactly did you do to piss off your previous employer?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

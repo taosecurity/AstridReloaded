@@ -1,0 +1,19 @@
+FormKey: 000B5A:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B5D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 8278264
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Is this the part where I wait for you to catch up, or do I need to send a search party for your attention span?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

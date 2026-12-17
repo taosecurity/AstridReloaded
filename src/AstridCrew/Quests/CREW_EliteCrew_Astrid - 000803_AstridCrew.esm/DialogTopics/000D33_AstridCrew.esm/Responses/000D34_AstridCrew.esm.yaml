@@ -1,0 +1,27 @@
+FormKey: 000D34:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  ResponseText:
+    TargetLanguage: English
+    Value: Is there anything that's off-limits for you, a line you won't cross?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 500
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 600
+StartScene: 000886:AstridCrew.esm
+INTV: 0x01000000
+StartScenePhase: STARTPHASE
+SubtitlePriority: Low

@@ -1,0 +1,18 @@
+FormKey: 000B0D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 988056
+  EmotionOut: 8.033334
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.3333334
+  ResponseText:
+    TargetLanguage: English
+    Value: It's about making it look like nothing more than an unfortunate tragedy. No messy confrontations, no obvious signs of foul play.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

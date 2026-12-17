@@ -1,0 +1,16 @@
+FormKey: 000AAA:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AB0:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6469113
+  ResponseText:
+    TargetLanguage: English
+    Value: Fade into oblivion.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

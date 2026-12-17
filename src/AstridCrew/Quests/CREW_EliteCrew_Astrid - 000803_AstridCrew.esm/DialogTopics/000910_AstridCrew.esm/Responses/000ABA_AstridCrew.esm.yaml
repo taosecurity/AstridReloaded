@@ -1,0 +1,19 @@
+FormKey: 000ABA:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AB1:AstridCrew.esm
+Responses:
+- Emotion: 0FA851:Starfield.esm
+  WEMFile: 8515843
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6
+  ResponseText:
+    TargetLanguage: English
+    Value: Want me to keep score?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

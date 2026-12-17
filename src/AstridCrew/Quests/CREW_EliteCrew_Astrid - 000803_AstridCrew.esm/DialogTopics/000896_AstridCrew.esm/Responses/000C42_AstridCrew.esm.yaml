@@ -1,0 +1,17 @@
+FormKey: 000C42:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C45:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11110676
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Going solo for a bit.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

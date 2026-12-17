@@ -1,0 +1,16 @@
+FormKey: 000C23:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C2D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 397204
+  ResponseText:
+    TargetLanguage: English
+    Value: Dominance asserted.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

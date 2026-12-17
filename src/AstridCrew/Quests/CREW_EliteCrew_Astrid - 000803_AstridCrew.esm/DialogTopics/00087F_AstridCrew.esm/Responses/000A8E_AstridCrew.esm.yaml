@@ -1,0 +1,58 @@
+FormKey: 000A8E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 18E864:Starfield.esm
+  WEMFile: 8877517
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.766667
+  ResponseText:
+    TargetLanguage: English
+    Value: Ah, my childhood. A tale as heartbreaking as it is inspiring.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+  Animation:
+    NpcAnimation: 2C02F2:Starfield.esm
+    Subgraph: $(Subgraph)\Relaxed_Lib_Yes_M09.af
+    BodyArchetype: Null
+    FaceArchetype: Null
+    Flavor: Null
+    DelayStartTimeAction: 0
+    Action: Null
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 8973734
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: 'Picture this: I grew up in a quaint little village, surrounded by rolling hills and a loving family.'
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 5416021
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.733333
+  ResponseText:
+    TargetLanguage: English
+    Value: My parents were farmers, simple folks with big hearts.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 0FA853:Starfield.esm
+  WEMFile: 1607747
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: But one day tragedy struck when a gang of ruthless bandits raided our peaceful village.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

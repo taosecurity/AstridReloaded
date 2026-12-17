@@ -1,0 +1,20 @@
+FormKey: 000A2B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 3491894
+  ResponseText:
+    TargetLanguage: English
+    Value: What sort of things did your previous jobs involve?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 200
+StartScenePhase: ''
+SubtitlePriority: Low

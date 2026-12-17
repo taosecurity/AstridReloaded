@@ -1,0 +1,19 @@
+FormKey: 000A49:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 1652389
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I got tired of taking orders. I wanted more control over my life, and, well, money is a powerful motivator.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000889:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTION PHASE1
+SubtitlePriority: Low

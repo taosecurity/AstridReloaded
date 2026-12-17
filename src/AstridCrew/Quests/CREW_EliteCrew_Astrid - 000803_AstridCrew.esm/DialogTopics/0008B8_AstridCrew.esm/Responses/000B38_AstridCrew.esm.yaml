@@ -1,0 +1,20 @@
+FormKey: 000B38:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 8157058
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.9000006
+  ResponseText:
+    TargetLanguage: English
+    Value: Save the small talk. I'm not here for idle banter.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00088A:AstridCrew.esm
+INTV: 0x01000000
+StartScenePhase: INTRO PHASE
+SubtitlePriority: Low

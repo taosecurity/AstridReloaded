@@ -1,0 +1,17 @@
+FormKey: 000C75:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C7B:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12980052
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Are we collecting souvenirs? Or perhaps preparing for doomsday.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

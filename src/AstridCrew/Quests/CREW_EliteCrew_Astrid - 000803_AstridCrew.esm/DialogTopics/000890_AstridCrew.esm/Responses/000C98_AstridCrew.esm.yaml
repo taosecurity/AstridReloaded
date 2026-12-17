@@ -1,0 +1,17 @@
+FormKey: 000C98:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13852185
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: I can feel my skills getting rusty already.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

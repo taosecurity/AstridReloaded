@@ -1,0 +1,17 @@
+FormKey: 000C64:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C65:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4194800
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: If you think you deserve applause, you'll have to keep waiting.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

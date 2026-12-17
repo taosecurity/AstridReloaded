@@ -1,0 +1,17 @@
+FormKey: 000C2F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C33:AstridCrew.esm
+Responses:
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 13342751
+  EmotionOut: 3.4
+  ResponseText:
+    TargetLanguage: English
+    Value: Scattering like roaches.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

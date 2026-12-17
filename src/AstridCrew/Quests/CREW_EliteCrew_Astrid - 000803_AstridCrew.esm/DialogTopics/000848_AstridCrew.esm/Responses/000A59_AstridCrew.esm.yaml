@@ -1,0 +1,14 @@
+FormKey: 000A59:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 6560126
+  ResponseText:
+    TargetLanguage: English
+    Value: I take it this isn't the face you were born with?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

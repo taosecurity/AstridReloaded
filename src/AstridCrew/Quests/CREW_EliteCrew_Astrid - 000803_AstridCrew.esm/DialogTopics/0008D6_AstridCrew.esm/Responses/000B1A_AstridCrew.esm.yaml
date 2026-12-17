@@ -1,0 +1,14 @@
+FormKey: 000B1A:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 8165029
+  ResponseText:
+    TargetLanguage: English
+    Value: What if someone starts connecting the dots?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

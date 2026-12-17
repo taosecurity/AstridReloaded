@@ -1,0 +1,17 @@
+FormKey: 000C60:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C65:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 16097166
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Let me know when you pull the rabbit out of that helmet.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

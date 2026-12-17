@@ -1,0 +1,14 @@
+FormKey: 000B02:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 1660164
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's get moving.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

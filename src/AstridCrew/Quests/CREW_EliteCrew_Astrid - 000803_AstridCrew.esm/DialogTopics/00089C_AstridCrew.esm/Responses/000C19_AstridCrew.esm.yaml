@@ -1,0 +1,17 @@
+FormKey: 000C19:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C1C:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 4787397
+  EmotionOut: 6.766667
+  ResponseText:
+    TargetLanguage: English
+    Value: Hasty retreat, amusing.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

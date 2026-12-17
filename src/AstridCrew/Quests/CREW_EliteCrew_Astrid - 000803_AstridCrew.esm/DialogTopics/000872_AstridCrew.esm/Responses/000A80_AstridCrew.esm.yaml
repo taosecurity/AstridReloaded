@@ -1,0 +1,19 @@
+FormKey: 000A80:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000A85:AstridCrew.esm
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 13260792
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.1
+  ResponseText:
+    TargetLanguage: English
+    Value: Glad this is over.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

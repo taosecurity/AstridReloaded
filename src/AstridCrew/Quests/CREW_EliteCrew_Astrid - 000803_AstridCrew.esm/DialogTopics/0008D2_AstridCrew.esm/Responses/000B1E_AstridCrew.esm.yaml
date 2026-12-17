@@ -1,0 +1,18 @@
+FormKey: 000B1E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 12869582
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 4.8333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's say I was doing quite a bit of unauthorized freelance work on the side.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

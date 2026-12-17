@@ -1,0 +1,15 @@
+FormKey: 000B45:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 6841979
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: I'll pass.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

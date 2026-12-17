@@ -1,0 +1,17 @@
+FormKey: 000CA5:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1353082
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Another day, another planet, and the mandatory spacesuit ensemble.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

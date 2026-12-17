@@ -1,0 +1,17 @@
+FormKey: 000C20:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C22:AstridCrew.esm
+Responses:
+- Emotion: 0FDC77:Starfield.esm
+  WEMFile: 2326361
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Playtime's over.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

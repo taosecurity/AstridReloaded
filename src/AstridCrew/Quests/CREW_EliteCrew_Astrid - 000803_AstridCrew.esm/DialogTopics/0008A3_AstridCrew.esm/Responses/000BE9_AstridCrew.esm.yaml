@@ -1,0 +1,17 @@
+FormKey: 000BE9:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BF1:AstridCrew.esm
+Responses:
+- Emotion: 100286:Starfield.esm
+  WEMFile: 15192293
+  EmotionOut: 2.766667
+  ResponseText:
+    TargetLanguage: English
+    Value: Amateur hour, clearly.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

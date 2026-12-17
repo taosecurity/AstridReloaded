@@ -1,0 +1,17 @@
+FormKey: 000C6B:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6075109
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Hazardous terrain. Your idea of a casual walk?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

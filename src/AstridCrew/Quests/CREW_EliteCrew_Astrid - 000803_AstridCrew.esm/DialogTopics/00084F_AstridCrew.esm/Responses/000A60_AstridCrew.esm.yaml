@@ -1,0 +1,14 @@
+FormKey: 000A60:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 6796201
+  ResponseText:
+    TargetLanguage: English
+    Value: What about their likes and dislikes? How do you learn those?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

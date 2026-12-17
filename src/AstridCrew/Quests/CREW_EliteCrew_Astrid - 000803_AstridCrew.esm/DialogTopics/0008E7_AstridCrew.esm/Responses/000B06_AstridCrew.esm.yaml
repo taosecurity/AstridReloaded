@@ -1,0 +1,35 @@
+FormKey: 000B06:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 2333AD:Starfield.esm
+  WEMFile: 16499634
+  EmotionOut: 0.86666673
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Stop me if you've heard this one before.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 198BC6:Starfield.esm
+  WEMFile: 4539356
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.0666667
+  ResponseText:
+    TargetLanguage: English
+    Value: There was this one tech magnate with a weakness for the intellectual connection and some rather eccentric tastes.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 500
+StartScenePhase: ''
+SubtitlePriority: Low

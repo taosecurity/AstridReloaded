@@ -1,0 +1,17 @@
+FormKey: 000CAC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12086040
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Another day, another cosmic fashion crime committed in the name of survival.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

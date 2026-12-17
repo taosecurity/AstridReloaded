@@ -1,0 +1,24 @@
+FormKey: 000B40:AstridCrew.esm
+EditorID: CREW_EliteCrew_AstridLimitsSharedInfo
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13492528
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Lines are for coloring books and last I checked, we are both too old for them, you significantly more so.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+  TextHash: 0x20823EA1D929D801
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsAliasRefConditionData
+  ComparisonValue: 1
+StartScenePhase: ''
+SubtitlePriority: Low

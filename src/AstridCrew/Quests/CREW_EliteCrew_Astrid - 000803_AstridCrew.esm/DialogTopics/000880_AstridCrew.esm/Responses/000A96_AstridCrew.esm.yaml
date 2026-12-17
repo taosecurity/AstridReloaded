@@ -1,0 +1,19 @@
+FormKey: 000A96:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000A9A:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11672433
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.1
+  ResponseText:
+    TargetLanguage: English
+    Value: Wishlist fulfilled?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

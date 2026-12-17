@@ -1,0 +1,17 @@
+FormKey: 000C00:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C05:AstridCrew.esm
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 5564564
+  EmotionOut: 1.7666668
+  ResponseText:
+    TargetLanguage: English
+    Value: Something stirred, keep watch.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

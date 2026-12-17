@@ -1,0 +1,17 @@
+FormKey: 000C13:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C16:AstridCrew.esm
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 2021939
+  EmotionOut: 9.766667
+  ResponseText:
+    TargetLanguage: English
+    Value: Something's watching us.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

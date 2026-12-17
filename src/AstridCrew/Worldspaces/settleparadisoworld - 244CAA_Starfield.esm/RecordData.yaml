@@ -1,0 +1,82 @@
+FormKey: 244CAA:Starfield.esm
+MajorRecordFlagsRaw: 4
+EditorID: settleparadisoworld
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- NotPlayable
+Components:
+- MutagenObjectType: WorldSpaceOverlayComponent
+  SNAM: 0x34F10000
+  PNAM: 0x02000000
+  SurfaceBlock: 244C66:Starfield.esm
+Name:
+  TargetLanguage: English
+  Value: Paradiso
+Location: 26310D:Starfield.esm
+Biome: 110FCB:Starfield.esm
+Climate: 3319DE:Starfield.esm
+LodWater: 000018:Starfield.esm
+LodWaterHeight: 0
+LandDefaults:
+  DefaultLandHeight: -2048
+  DefaultWaterHeight: 55
+MapData: {}
+WorldMapOffset:
+  WorldMapOffsetScale: 1
+DistantLodMultiplier: 1
+Flags:
+- SmallWorld
+FNAM: 0x00
+ObjectBoundsMin: -1.3916016, -1.8798828
+ObjectBoundsMax: 1.6601562, 1.4648438
+GNAM: 1
+CellWaterHeightLocations: []
+WaterHeights: []
+HNAM: 0x05
+TopCell:
+  FormKey: 244CA3:Starfield.esm
+  IsCompressed: True
+  MajorRecordFlagsRaw: 263168
+  FormVersion: 555
+  StarfieldMajorRecordFlags:
+  - 0x400
+  - Compressed
+  Flags:
+  - HasWater
+  Grid: {}
+  LightingTemplate: Null
+  WaterHeight: 3.4028235E+38
+  XILS: 1
+  Persistent:
+  - MutagenObjectType: PlacedNpc
+    FormKey: 000CFB:AstridCrew.esm
+    MajorRecordFlagsRaw: 1024
+    EditorID: AstridRef
+    FormVersion: 555
+    StarfieldMajorRecordFlags:
+    - 0x400
+    Base: 000801:AstridCrew.esm
+    PersistentLocation: 26310D:Starfield.esm
+    LinkedReferences:
+    - KeywordOrReference: 1757F3:Starfield.esm
+      Reference: 000CFC:AstridCrew.esm
+    - KeywordOrReference: 184820:Starfield.esm
+      Reference: 000CFC:AstridCrew.esm
+    IsLinkedRefTransient: True
+    Position: -91.636345, 14.894322, 154.00917
+    MajorFlags:
+    - Persistent
+  - MutagenObjectType: PlacedObject
+    FormKey: 000CFC:AstridCrew.esm
+    MajorRecordFlagsRaw: 1024
+    EditorID: CrewAstridSandboxMarker2
+    FormVersion: 555
+    StarfieldMajorRecordFlags:
+    - 0x400
+    Base: 000034:Starfield.esm
+    Position: -91.636345, 14.894322, 154.00917
+  MajorFlags:
+  - Persistent
+  - 0x40000
+MajorFlags:
+- 0x4

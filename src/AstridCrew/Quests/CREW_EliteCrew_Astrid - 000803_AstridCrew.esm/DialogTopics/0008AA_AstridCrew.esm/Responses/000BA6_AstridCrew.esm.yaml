@@ -1,0 +1,16 @@
+FormKey: 000BA6:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BAD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1345931
+  ResponseText:
+    TargetLanguage: English
+    Value: Weapon's working again!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

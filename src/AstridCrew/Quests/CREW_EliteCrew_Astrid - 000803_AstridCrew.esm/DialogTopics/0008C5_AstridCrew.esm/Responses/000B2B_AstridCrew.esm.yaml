@@ -1,0 +1,14 @@
+FormKey: 000B2B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 8641111
+  ResponseText:
+    TargetLanguage: English
+    Value: What if I told you I'm not exactly on the side of the angels?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

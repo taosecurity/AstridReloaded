@@ -1,0 +1,19 @@
+FormKey: 000AB8:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AB1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4484101
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.533334
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's make sure we cash in afterwards.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

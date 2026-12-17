@@ -1,0 +1,24 @@
+FormKey: 000D20:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  ResponseText:
+    TargetLanguage: English
+    Value: "[Persuade] I can't afford what you're asking. Will you work for less?"
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 700
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 710
+StartScenePhase: ''
+SubtitlePriority: Low

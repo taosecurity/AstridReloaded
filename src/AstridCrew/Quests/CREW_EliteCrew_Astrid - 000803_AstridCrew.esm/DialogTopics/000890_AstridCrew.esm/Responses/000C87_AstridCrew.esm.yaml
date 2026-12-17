@@ -1,0 +1,17 @@
+FormKey: 000C87:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1859127
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Watch my back, we're venturing into the lions' neon den.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

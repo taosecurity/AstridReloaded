@@ -1,0 +1,17 @@
+FormKey: 000C1A:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C1C:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 11807624
+  EmotionOut: 2.8000002
+  ResponseText:
+    TargetLanguage: English
+    Value: Panic suits them well.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

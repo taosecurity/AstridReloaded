@@ -1,0 +1,19 @@
+FormKey: 000B6E:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B7D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1710299
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Work's been going fine, thank you for asking.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

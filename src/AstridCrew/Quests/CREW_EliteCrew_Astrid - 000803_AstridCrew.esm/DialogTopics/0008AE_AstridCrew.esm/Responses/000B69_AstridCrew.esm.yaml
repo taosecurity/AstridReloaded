@@ -1,0 +1,19 @@
+FormKey: 000B69:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B7D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1320871
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Well, well, look who's gracing my presence.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

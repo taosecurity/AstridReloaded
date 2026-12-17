@@ -1,0 +1,16 @@
+FormKey: 000B34:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 64
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 15822442
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: You're getting on my nerves. I suggest you back off before things get messy.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: QUESTION PHASE
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C9B:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC4:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11641350
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Akila City, the town that never forgets a face, especially when it comes with a bounty attached.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,42 @@
+FormKey: 000B17:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 8314314
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 7.033334
+  ResponseText:
+    TargetLanguage: English
+    Value: I don't leave it to chance, I engineer the accidents.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 8314315
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 7.033334
+  ResponseText:
+    TargetLanguage: English
+    Value: Knowing the environment, understanding the variables, and strategically placing myself allows for a swift departure. It's less show and more calculated execution.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 0FA84D:Starfield.esm
+  WEMFile: 8314316
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 7.033334
+  ResponseText:
+    TargetLanguage: English
+    Value: I'm already gone before anyone realizes the stage has changed.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000887:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTION PHASE
+SubtitlePriority: Low

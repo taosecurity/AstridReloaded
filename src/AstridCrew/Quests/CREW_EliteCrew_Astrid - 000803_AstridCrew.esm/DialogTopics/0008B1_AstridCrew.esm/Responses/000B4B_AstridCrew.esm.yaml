@@ -1,0 +1,15 @@
+FormKey: 000B4B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 2488354
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: If you insist.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

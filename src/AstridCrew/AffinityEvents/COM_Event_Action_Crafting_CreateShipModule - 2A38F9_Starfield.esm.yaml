@@ -1,0 +1,34 @@
+FormKey: 2A38F9:Starfield.esm
+VersionControl: 2110657
+EditorID: COM_Event_Action_Crafting_CreateShipModule
+FormVersion: 581
+Version2: 11
+Flags:
+- AllowRepeatedEvents
+ContextNotes: Player creates a ship module. (Conditions Targer = the modified ship ref)
+ActorReactions:
+- Actor: 0059A7:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 005787:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 005999:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 005983:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 255D1D:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 17A867:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 1593FC:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 27E28D:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 0EFF66:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 000801:AstridCrew.esm
+  ReactionValue: 005ACC:Starfield.esm
+ActorValue: 0A1B80:Starfield.esm
+EventSize: 005AD2:Starfield.esm
+DistanceToPlayer: 2A8033:Starfield.esm
+CooldownInMinutes: 2A8035:Starfield.esm
+RequiredFaction: 03BD86:Starfield.esm

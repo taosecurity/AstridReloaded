@@ -1,0 +1,17 @@
+FormKey: 000D4E:AstridCrew.esm
+FormVersion: 582
+Flags:
+  Flags: 2
+Responses:
+- Emotion: 0FA851:Starfield.esm
+  WEMFile: 11391046
+  EmotionOut: 4.16
+  ResponseText:
+    TargetLanguage: English
+    Value: Prisoners? Now you're speaking my language. Let's see what you've got.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+INTV: 0x02000000
+StartScenePhase: ''
+SubtitlePriority: Low

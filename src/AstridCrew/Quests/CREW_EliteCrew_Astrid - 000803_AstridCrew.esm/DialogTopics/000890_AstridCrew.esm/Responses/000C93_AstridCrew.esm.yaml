@@ -1,0 +1,17 @@
+FormKey: 000C93:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5429057
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: My skills deserve more than Cydonia.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

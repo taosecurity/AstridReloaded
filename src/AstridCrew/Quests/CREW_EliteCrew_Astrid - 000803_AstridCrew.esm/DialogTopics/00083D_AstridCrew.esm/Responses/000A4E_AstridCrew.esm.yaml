@@ -1,0 +1,19 @@
+FormKey: 000A4E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA849:Starfield.esm
+  WEMFile: 13666977
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Watch your next words. You're treading on dangerous ground.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00088A:AstridCrew.esm
+INTV: 0x03000000
+StartScenePhase: QUESTION PHASE
+SubtitlePriority: Low

@@ -1,0 +1,14 @@
+FormKey: 000B33:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 2708260
+  ResponseText:
+    TargetLanguage: English
+    Value: You stood out to me in this crowd, not just because of your appearance. I sensed a certain... resilience.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

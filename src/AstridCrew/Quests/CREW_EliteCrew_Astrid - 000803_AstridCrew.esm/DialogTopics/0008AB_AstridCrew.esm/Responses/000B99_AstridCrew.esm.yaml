@@ -1,0 +1,16 @@
+FormKey: 000B99:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BA2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2323381
+  ResponseText:
+    TargetLanguage: English
+    Value: The shield needs more power!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

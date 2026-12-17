@@ -1,0 +1,16 @@
+FormKey: 000AAF:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AB0:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9721181
+  ResponseText:
+    TargetLanguage: English
+    Value: My lethal touch got another one.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

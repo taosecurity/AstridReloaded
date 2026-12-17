@@ -1,0 +1,17 @@
+FormKey: 000AF3:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AF5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 8497915
+  EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: I was about to leave.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

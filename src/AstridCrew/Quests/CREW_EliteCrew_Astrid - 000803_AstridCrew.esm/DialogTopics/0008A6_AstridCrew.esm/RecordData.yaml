@@ -1,0 +1,13 @@
+FormKey: 0008A6:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Combat
+Subtype: ThrowGrenade
+SubtypeName: ThrowGrenade
+TopicInfoList:
+- 000BD4:AstridCrew.esm
+- 000BCF:AstridCrew.esm
+- 000BD0:AstridCrew.esm
+- 000BD1:AstridCrew.esm
+- 000BD2:AstridCrew.esm
+- 000BD3:AstridCrew.esm

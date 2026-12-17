@@ -1,0 +1,17 @@
+FormKey: 000A50:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 114CC3:Starfield.esm
+  WEMFile: 9922017
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I had been dancing on the edge for quite some time, as it turns out Ryujin doesn't take kindly to their employees doing hits on their lineage. Still, I got the job done.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

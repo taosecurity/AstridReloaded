@@ -1,0 +1,14 @@
+FormKey: 000B04:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13983839
+  ResponseText:
+    TargetLanguage: English
+    Value: So what are you planning to do with your Ryujin situation?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

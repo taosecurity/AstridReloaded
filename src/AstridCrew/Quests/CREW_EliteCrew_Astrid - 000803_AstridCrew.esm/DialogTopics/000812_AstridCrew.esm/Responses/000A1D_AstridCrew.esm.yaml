@@ -1,0 +1,23 @@
+FormKey: 000A1D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 4835953
+  ResponseText:
+    TargetLanguage: English
+    Value: I'd like to know more about the killing part of your whole process.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 400
+  ComparisonValue: 1
+StartScene: 000887:AstridCrew.esm
+INTV: 0x01000000
+StartScenePhase: STARTPHASE
+SubtitlePriority: Low

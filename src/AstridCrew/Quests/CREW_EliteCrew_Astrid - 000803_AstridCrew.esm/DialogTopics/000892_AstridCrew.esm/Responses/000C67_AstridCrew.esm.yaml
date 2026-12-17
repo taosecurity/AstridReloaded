@@ -1,0 +1,17 @@
+FormKey: 000C67:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 8733681
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Hazards on the ground. Your way of spicing up our day?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

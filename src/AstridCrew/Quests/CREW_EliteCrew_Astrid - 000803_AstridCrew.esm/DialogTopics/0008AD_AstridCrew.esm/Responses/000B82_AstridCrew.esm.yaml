@@ -1,0 +1,16 @@
+FormKey: 000B82:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12280478
+  ResponseText:
+    TargetLanguage: English
+    Value: They seriously thought they could win?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,19 @@
+FormKey: 000A9B:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AA5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 3208715
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.433333
+  ResponseText:
+    TargetLanguage: English
+    Value: Remind me to pack an extra layer next time.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

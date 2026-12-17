@@ -1,0 +1,19 @@
+FormKey: 000B5C:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B5D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9354369
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 10.000001
+  ResponseText:
+    TargetLanguage: English
+    Value: I hope your mental vacation is going well. Let me know when you're back.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

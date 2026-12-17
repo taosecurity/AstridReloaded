@@ -1,0 +1,20 @@
+FormKey: 000805:AstridCrew.esm
+EditorID: CrewElite_PersonalCrimeFaction_Astrid
+FormVersion: 555
+Flags:
+- TrackCrime
+- IgnoreMurder
+- IgnoreAssault
+- IgnoreStealing
+- IgnoreTrespass
+- DoNotReportCrimesAgainstMembers
+- IgnorePickpocket
+- IgnorePiracy
+- IgnoreSmuggling
+SharedCrimeFactionList: 000D0D:AstridCrew.esm
+CrimeValues:
+  AttackOnSight: True
+VendorValues:
+  EndHour: 24
+  BuysStolenItems: True
+  BuysNonStolenItems: True

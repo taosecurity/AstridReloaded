@@ -1,0 +1,9 @@
+FormKey: 0008A2:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Combat
+Subtype: Death
+SubtypeName: Death
+TopicInfoList:
+- 000BF3:AstridCrew.esm
+- 000BF2:AstridCrew.esm

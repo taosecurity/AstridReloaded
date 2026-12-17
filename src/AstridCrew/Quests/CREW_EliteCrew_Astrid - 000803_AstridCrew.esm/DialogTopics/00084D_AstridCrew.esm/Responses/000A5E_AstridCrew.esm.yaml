@@ -1,0 +1,22 @@
+FormKey: 000A5E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 9970473
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.066667
+  ResponseText:
+    TargetLanguage: English
+    Value: It's about becoming the missing piece in their life puzzle. The one they never knew they were searching for. By the time they realize, they're already captivated, and that's when I strike.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 300
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

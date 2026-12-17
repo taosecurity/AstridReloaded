@@ -1,0 +1,33 @@
+FormKey: 000A79:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 12695783
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.066667
+  ResponseText:
+    TargetLanguage: English
+    Value: I've never taken you for a coward. You say I should resign myself to hiding like a frightened mouse?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 114CC3:Starfield.esm
+  WEMFile: 12695784
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.066667
+  ResponseText:
+    TargetLanguage: English
+    Value: Thanks, but no thanks. Ryujin isn't getting any respite from me.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 830
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

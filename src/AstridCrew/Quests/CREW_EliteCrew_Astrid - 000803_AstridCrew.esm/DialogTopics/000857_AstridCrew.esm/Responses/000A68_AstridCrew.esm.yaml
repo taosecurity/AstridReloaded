@@ -1,0 +1,14 @@
+FormKey: 000A68:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 5324819
+  ResponseText:
+    TargetLanguage: English
+    Value: What kind of deviant tastes are we talking about here?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

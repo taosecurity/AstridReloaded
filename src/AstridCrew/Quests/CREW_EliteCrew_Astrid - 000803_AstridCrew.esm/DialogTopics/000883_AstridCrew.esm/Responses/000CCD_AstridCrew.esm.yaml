@@ -1,0 +1,14 @@
+FormKey: 000CCD:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13717211
+  ResponseText:
+    TargetLanguage: English
+    Value: So, what, you just watch other people, for a living?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000A4C:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA851:Starfield.esm
+  WEMFile: 211858
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 2.866667
+  ResponseText:
+    TargetLanguage: English
+    Value: Don't worry, you're in no danger from me, as long as you keep being useful.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

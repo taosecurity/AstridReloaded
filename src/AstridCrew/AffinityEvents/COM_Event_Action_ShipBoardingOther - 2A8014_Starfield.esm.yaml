@@ -1,0 +1,76 @@
+FormKey: 2A8014:Starfield.esm
+VersionControl: 2110657
+EditorID: COM_Event_Action_ShipBoardingOther
+FormVersion: 581
+Version2: 12
+Flags:
+- AllowRepeatedEvents
+ContextNotes: Player and crew are leaving their ship and boarding another one.
+ActorReactions:
+- Actor: 0059A7:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 005787:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 29C17F:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 005999:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 005983:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 299F6F:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 16B3D3:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 27AB15:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 14E865:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 1CDAFD:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 255D1D:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 17A867:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 014E5B:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 00563A:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 1D8990:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 005638:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 0143A0:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 018947:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 16D16D:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 015DF3:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 1593FC:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 017627:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 1A93A5:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 017628:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 27E28D:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 1D635D:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 014E58:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 147958:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 0057BB:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 0EFF66:Starfield.esm
+  ReactionValue: 005ACC:Starfield.esm
+- Actor: 000801:AstridCrew.esm
+  ReactionValue: 005ACC:Starfield.esm
+ActorValue: 0A1B80:Starfield.esm
+EventSize: 005AD2:Starfield.esm
+DistanceToPlayer: 2A8033:Starfield.esm
+CooldownInMinutes: 2A8035:Starfield.esm
+RequiredFaction: 03BD86:Starfield.esm

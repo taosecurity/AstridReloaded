@@ -1,0 +1,14 @@
+FormKey: 000A44:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 14900383
+  ResponseText:
+    TargetLanguage: English
+    Value: Good thing I don't have kids of my own then.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

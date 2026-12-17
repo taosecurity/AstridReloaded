@@ -1,0 +1,347 @@
+FormKey: 000801:AstridCrew.esm
+IsCompressed: True
+MajorRecordFlagsRaw: 262144
+EditorID: Crew_Elite_Astrid
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- Compressed
+VirtualMachineAdapter:
+  Scripts:
+  - Name: AstridCrimeResponseScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AffinityEventOnCombat
+      Object: 180F0A:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AffinityEventOnKill
+      Object: 180F0B:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Aggression
+      Object: 0002BC:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Assistance
+      Object: 0002C1:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: COM_AngerReason_Common_1_Murder
+      Object: 2C2A36:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: COM_NotCivilian
+      Object: 0F223F:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CREW_Elite_IsAngry
+      Object: 06D17D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CurrentCompanionFaction
+      Object: 023C01:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: EliteCrew_Angry_Message
+      Object: 0C6587:Starfield.esm
+    - MutagenObjectType: ScriptObjectListProperty
+      Name: ProtectedActors
+      Objects:
+      - Name: ''
+        Object: 0143A0:Starfield.esm
+      - Name: ''
+        Object: 14E865:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQ_Companions
+      Object: 2A567C:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQ_Crew
+      Object: 2A567D:Starfield.esm
+  - Name: com_crew_giveitemactorscript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: COM_CREW_CND_GiveItemAvailable
+      Object: 17AD8D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: COM_CREW_GiveItem_HasItems
+      Object: 3371F0:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: COM_CREW_GiveItemAvailableCooldownDays
+      Object: 17AD92:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: COM_CREW_GiveItemAvailableDay
+      Object: 17AD91:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: COM_CREW_GiveItemReminder
+      Object: 17AD8B:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: GiveItemList
+      Object: 000CF9:AstridCrew.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQ_Crew
+      Object: 2A567D:Starfield.esm
+  - Name: EliteCrew_StartQuestonLoadScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ECQuest
+      Object: 000803:AstridCrew.esm
+  - Name: elitecrewdebugscript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CrewQuest
+      Object: 000803:AstridCrew.esm
+ObjectBounds:
+  First: -0.31000048, -0.31000048, -4.7683716E-07
+  Second: 0.31000048, 0.31000048, 1.8000004
+Flags:
+- Female
+- Essential
+- AutoCalcStats
+- Unique
+- DoesntAffectStealthMeter
+Level:
+  MutagenObjectType: PcLevelMult
+  LevelMult: 1
+CalcMinLevel: 10
+DispositionBase: 35
+UseTemplateActors: Stats
+Factions:
+- Faction: 000805:AstridCrew.esm
+- Faction: 014312:Starfield.esm
+  Rank: -1
+- Faction: 014314:Starfield.esm
+  Rank: -1
+- Faction: 0143A2:Starfield.esm
+  Rank: -1
+Voice: 000CCC:AstridCrew.esm
+DefaultTemplate: 12FDDE:Starfield.esm
+TemplateActors:
+  StatsTemplate: 12FDDE:Starfield.esm
+Race: 00347D:Starfield.esm
+Perks:
+- Perk: 06B728:Starfield.esm
+  Rank: 1
+- Perk: 21B8D4:Starfield.esm
+  Rank: 1
+- Perk: 21B8DA:Starfield.esm
+  Rank: 2
+- Perk: 27DF98:Starfield.esm
+  Rank: 1
+- Perk: 21B8C6:Starfield.esm
+  Rank: 1
+Properties:
+- ActorValue: 0002C2:Starfield.esm
+- ActorValue: 0002C3:Starfield.esm
+- ActorValue: 0002C4:Starfield.esm
+- ActorValue: 0002C5:Starfield.esm
+- ActorValue: 0002C6:Starfield.esm
+- ActorValue: 0002C7:Starfield.esm
+- ActorValue: 0002C8:Starfield.esm
+- ActorValue: 0002CC:Starfield.esm
+  Value: 15
+- ActorValue: 0002D4:Starfield.esm
+  Value: 300
+- ActorValue: 0002D5:Starfield.esm
+  Value: 50
+- ActorValue: 0002DA:Starfield.esm
+  Value: 100
+- ActorValue: 000385:Starfield.esm
+  Value: 100
+Items:
+- Item:
+    Item: 00000A:Starfield.esm
+    Count: 10
+- Item:
+    Item: 0055CB:Starfield.esm
+    Count: 4
+- Item:
+    Item: 26D966:Starfield.esm
+    Count: 1
+- Item:
+    Item: 2B5599:Starfield.esm
+    Count: 12
+- Item:
+    Item: 2C5881:Starfield.esm
+    Count: 3
+- Item:
+    Item: 2E0725:Starfield.esm
+    Count: 1
+Aggression: Aggressive
+Confidence: Cautious
+EnergyLevel: 50
+Responsibility: NoCrime
+Assistance: HelpsFriendsAndAllies
+Packages:
+- 000806:AstridCrew.esm
+Keywords:
+- 0AD52A:Starfield.esm
+- 0E53A8:Starfield.esm
+- 0F55DC:Starfield.esm
+- 1D03E1:Starfield.esm
+- 21B1FC:Starfield.esm
+- 23F1CA:Starfield.esm
+- 270729:Starfield.esm
+- 28BF2B:Starfield.esm
+Class: 010B2F:Starfield.esm
+Name:
+  TargetLanguage: English
+  Value: Astrid
+ShortName:
+  TargetLanguage: English
+  Value: Astrid
+CalculatedHealth: 500
+CalculatedActionPoints: 50
+GearedUpWeapons: 1
+HeadParts:
+- 012201:Starfield.esm
+- 012202:Starfield.esm
+- 012203:Starfield.esm
+- 026EB5:Starfield.esm
+- 0640B8:Starfield.esm
+- 078273:Starfield.esm
+- 133E4E:Starfield.esm
+- 3A2F00:Starfield.esm
+- 3BE58F:Starfield.esm
+NAM5: 0xFF00
+HeightMin: 1
+HeightMax: 1
+Weight:
+  Thin: 0.5
+  Muscular: 0.1
+DefaultOutfit: 13E5CF:Starfield.esm
+SpaceOutfit: 0A5637:Starfield.esm
+DefaultPackageList: 2C55CA:Starfield.esm
+CrimeFaction: 000805:AstridCrew.esm
+Tints:
+- TintType: SimpleGroup
+  TintGroup: Dermaesthetic
+  TintName: European_Female_yo1_Sk1
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/dermaesthetic/female_eu_yo1_sk1_derm_color.dds
+  TintColor: '#00000000'
+  TintIntensity: 64
+- TintType: SimpleGroup
+  TintGroup: Cheeks1
+  TintName: Blush
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/cheeks1/testblush01_mask.dds
+  TintColor: '#ADFF1051'
+  TintIntensity: 64
+- TintType: SimpleGroup
+  TintGroup: Cheeks2
+  TintName: Blush_Soft_Small
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/cheeks2/testblush02_mask.dds
+  TintColor: '#C3FF1F35'
+  TintIntensity: 64
+- TintType: SimpleGroup
+  TintGroup: Lipstick1
+  TintName: Lipstick_Standard
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/lipstick1/testlipstick01_mask.dds
+  TintColor: '#5AFF0902'
+  TintIntensity: 64
+- TintType: SimpleGroup
+  TintGroup: Lipstick2
+  TintName: Lip_Stain_Center
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/lipstick2/testlipstain02_mask.dds
+  TintColor: '#26FF0311'
+  TintIntensity: 64
+- TintType: SimpleGroup
+  TintGroup: Eyeshadow1
+  TintName: EyeShadow_Upper_01
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/eyeshadow1/testeyeshadowupper01_mask.dds
+  TintColor: '#C3FF1F35'
+  TintIntensity: 64
+- TintType: SimpleGroup
+  TintGroup: Eyeshadow2
+  TintName: EyeShadow_Lower_01
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/eyeshadow2/testeyeshadowlower01_mask.dds
+  TintColor: '#26FF0311'
+  TintIntensity: 64
+- TintType: SimpleGroup
+  TintGroup: Eyeliner1
+  TintName: Eyeliner_Lower_01
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/eyeliner2/testeyelinerlower01_mask.dds
+  TintColor: '#0BFF0B0B'
+  TintIntensity: 64
+- TintType: SimpleGroup
+  TintGroup: Eyeliner2
+  TintName: Eyeliner_Upper03
+  TintTexture: textures/actors/human/faces/chargen/postblenddetails/eyeliner1/testeyelinerupper03_mask.dds
+  TintColor: '#0BFF0B0B'
+  TintIntensity: 64
+BodyMorphRegionValues:
+  UpperTorso: 0.21
+FaceDialPositions:
+- Index: 57
+  Position: 0.36
+FaceMorphs:
+- Index: 17
+  MorphGroups:
+  - MorphGroup: Cheeks
+    BlendIntensity: 0.29260582
+  - MorphGroup: Chin
+    BlendIntensity: 0.41598317
+  - MorphGroup: Ears
+    BlendIntensity: 0.73
+  - MorphGroup: Eyes
+    BlendIntensity: 0.4909901
+  - MorphGroup: Forehead
+    BlendIntensity: 0.37742326
+  - MorphGroup: Jaw
+    BlendIntensity: 0.16224654
+  - MorphGroup: Mouth
+    BlendIntensity: 0.20223977
+  - MorphGroup: Neck
+    BlendIntensity: 0.16284941
+  - MorphGroup: Nose
+    BlendIntensity: 0.34021455
+- Index: 19
+  MorphGroups:
+  - MorphGroup: Cheeks
+    BlendIntensity: 0.08153159
+  - MorphGroup: Chin
+    BlendIntensity: 0.3683691
+  - MorphGroup: Eyes
+    BlendIntensity: 0.13207132
+  - MorphGroup: Forehead
+    BlendIntensity: 0.21181665
+  - MorphGroup: Jaw
+    BlendIntensity: 0.36521083
+  - MorphGroup: Mouth
+    BlendIntensity: 0.35586104
+  - MorphGroup: Neck
+    BlendIntensity: 0.23805232
+  - MorphGroup: Nose
+    BlendIntensity: 0.23237164
+MorphBlends:
+- BlendName: female_as_yo1_Cheeks
+  Intensity: 0.08153159
+- BlendName: female_as_yo1_Chin
+  Intensity: 0.3683691
+- BlendName: female_as_yo1_Eyes
+  Intensity: 0.13207132
+- BlendName: female_as_yo1_Forehead
+  Intensity: 0.21181665
+- BlendName: female_as_yo1_Jaw
+  Intensity: 0.36521083
+- BlendName: female_as_yo1_Mouth
+  Intensity: 0.35586104
+- BlendName: female_as_yo1_Neck
+  Intensity: 0.23805232
+- BlendName: female_as_yo1_Nose
+  Intensity: 0.23237164
+- BlendName: female_eu_yo1_Cheeks
+  Intensity: 0.29260582
+- BlendName: female_eu_yo1_Chin
+  Intensity: 0.41598317
+- BlendName: female_eu_yo1_Ears
+  Intensity: 0.73
+- BlendName: female_eu_yo1_Eyes
+  Intensity: 0.4909901
+- BlendName: female_eu_yo1_Forehead
+  Intensity: 0.37742326
+- BlendName: female_eu_yo1_Jaw
+  Intensity: 0.16224654
+- BlendName: female_eu_yo1_Mouth
+  Intensity: 0.20223977
+- BlendName: female_eu_yo1_Neck
+  Intensity: 0.16284941
+- BlendName: female_eu_yo1_Nose
+  Intensity: 0.34021455
+SkinToneIndex: 1
+HairColor: Blonde
+EyebrowColor: Brown
+EyeColor: Hazel
+Pronoun: SheHer
+MajorFlags:
+- 0x40000

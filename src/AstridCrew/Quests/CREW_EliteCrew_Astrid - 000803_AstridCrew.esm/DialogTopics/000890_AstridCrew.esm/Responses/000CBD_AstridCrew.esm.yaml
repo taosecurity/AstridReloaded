@@ -1,0 +1,17 @@
+FormKey: 000CBD:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15918266
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Hope we're here for a job, not for bonding with the local fauna.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C9C:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC4:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15213794
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: I've danced in these dusty streets more times than the locals care to remember.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

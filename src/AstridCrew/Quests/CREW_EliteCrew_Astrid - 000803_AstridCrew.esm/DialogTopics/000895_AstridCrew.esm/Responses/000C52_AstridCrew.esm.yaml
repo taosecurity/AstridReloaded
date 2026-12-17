@@ -1,0 +1,17 @@
+FormKey: 000C52:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5841201
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: I can carry, but I don't share what's mine.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,13 @@
+FormKey: 00089F:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Detection
+Subtype: NormalToLost
+SubtypeName: NormalToLost
+TopicInfoList:
+- 000C05:AstridCrew.esm
+- 000C00:AstridCrew.esm
+- 000C01:AstridCrew.esm
+- 000C02:AstridCrew.esm
+- 000C03:AstridCrew.esm
+- 000C04:AstridCrew.esm

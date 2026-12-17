@@ -1,0 +1,14 @@
+FormKey: 000AC2:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 1349659
+  ResponseText:
+    TargetLanguage: English
+    Value: As long as you're not holding out on me.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

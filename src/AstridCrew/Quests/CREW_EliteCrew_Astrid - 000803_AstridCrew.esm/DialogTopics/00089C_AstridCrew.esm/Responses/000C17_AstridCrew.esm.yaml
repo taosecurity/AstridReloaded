@@ -1,0 +1,17 @@
+FormKey: 000C17:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C1C:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 4951728
+  EmotionOut: 6.7333336
+  ResponseText:
+    TargetLanguage: English
+    Value: What? Too scared?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

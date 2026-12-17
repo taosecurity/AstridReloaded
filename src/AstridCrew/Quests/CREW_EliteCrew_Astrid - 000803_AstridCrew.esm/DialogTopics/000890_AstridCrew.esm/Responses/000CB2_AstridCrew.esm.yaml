@@ -1,0 +1,20 @@
+FormKey: 000CB2:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC6:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15374089
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Another day, another desolation tour. Remind me why I signed up for this?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

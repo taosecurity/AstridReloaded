@@ -1,0 +1,14 @@
+FormKey: 000A3A:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 1716847
+  ResponseText:
+    TargetLanguage: English
+    Value: Mind if I ask about your past?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

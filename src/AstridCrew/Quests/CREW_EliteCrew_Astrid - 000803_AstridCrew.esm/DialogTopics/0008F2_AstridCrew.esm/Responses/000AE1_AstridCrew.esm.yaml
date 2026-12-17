@@ -1,0 +1,20 @@
+FormKey: 000AE1:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AE8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6647519
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 7.166667
+  ResponseText:
+    TargetLanguage: English
+    Value: Guarding the air.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,22 @@
+FormKey: 000A71:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 2467791
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6
+  ResponseText:
+    TargetLanguage: English
+    Value: I'll bring my own shade of morality. It's called deadly practicality.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 600
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

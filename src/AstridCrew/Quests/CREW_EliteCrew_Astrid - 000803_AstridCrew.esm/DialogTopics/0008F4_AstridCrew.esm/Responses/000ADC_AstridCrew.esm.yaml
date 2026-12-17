@@ -1,0 +1,14 @@
+FormKey: 000ADC:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 15562688
+  ResponseText:
+    TargetLanguage: English
+    Value: No need to follow me. Enjoy your personal space.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,16 @@
+FormKey: 000C2C:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C2D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 16602006
+  ResponseText:
+    TargetLanguage: English
+    Value: Their defeat, our glory.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

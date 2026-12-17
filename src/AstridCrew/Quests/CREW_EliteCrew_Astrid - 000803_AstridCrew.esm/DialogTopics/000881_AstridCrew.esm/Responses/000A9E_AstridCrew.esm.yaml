@@ -1,0 +1,19 @@
+FormKey: 000A9E:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AA5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5295567
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.466667
+  ResponseText:
+    TargetLanguage: English
+    Value: What's next on our list of exotic vacation spots? Volcanic eruptions for a touch of warmth?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

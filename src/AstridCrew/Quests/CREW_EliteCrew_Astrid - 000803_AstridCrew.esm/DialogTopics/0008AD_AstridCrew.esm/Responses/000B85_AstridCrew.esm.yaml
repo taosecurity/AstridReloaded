@@ -1,0 +1,16 @@
+FormKey: 000B85:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2343883
+  ResponseText:
+    TargetLanguage: English
+    Value: Not even a challenge.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

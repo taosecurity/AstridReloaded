@@ -1,0 +1,16 @@
+FormKey: 000BF6:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BF9:AstridCrew.esm
+Responses:
+- Emotion: 100286:Starfield.esm
+  WEMFile: 4836620
+  ResponseText:
+    TargetLanguage: English
+    Value: Is that the best you got?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

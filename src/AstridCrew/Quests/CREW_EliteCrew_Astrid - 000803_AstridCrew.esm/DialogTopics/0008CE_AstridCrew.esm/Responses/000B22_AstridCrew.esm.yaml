@@ -1,0 +1,14 @@
+FormKey: 000B22:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 6461466
+  ResponseText:
+    TargetLanguage: English
+    Value: It's not exactly easy to find the right people for a ship with no rules, I'm taking a leap of faith here too.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C0C:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C10:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 7057202
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Time for a little dance.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

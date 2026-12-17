@@ -1,0 +1,16 @@
+FormKey: 000D5D:AstridCrew.esm
+FormVersion: 582
+Flags: {}
+Responses:
+- Emotion: 0C8673:Starfield.esm
+  WEMFile: 9310108
+  EmotionOut: 1.8666668
+  ResponseText:
+    TargetLanguage: English
+    Value: The suspense, for nothing.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+INTV: 0x02000000
+StartScenePhase: ''
+SubtitlePriority: Low

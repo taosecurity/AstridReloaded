@@ -1,0 +1,17 @@
+FormKey: 000AF1:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AF5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 3425842
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Took you long enough.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

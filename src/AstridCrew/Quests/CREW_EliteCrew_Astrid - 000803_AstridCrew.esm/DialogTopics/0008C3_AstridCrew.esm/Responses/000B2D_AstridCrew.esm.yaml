@@ -1,0 +1,14 @@
+FormKey: 000B2D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 4367465
+  ResponseText:
+    TargetLanguage: English
+    Value: Honestly, it wasn't your knife that caught my attention first, but you caught my attention nonetheless.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

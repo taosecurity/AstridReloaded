@@ -1,0 +1,17 @@
+FormKey: 000C77:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C7B:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 8786576
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I hope the ship's cargo hold is reinforced for your planetary collection.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,16 @@
+FormKey: 000BA5:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BAD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9251528
+  ResponseText:
+    TargetLanguage: English
+    Value: We got that weapon back online!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

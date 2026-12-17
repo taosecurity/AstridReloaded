@@ -1,0 +1,14 @@
+FormKey: 000A74:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 2541326
+  ResponseText:
+    TargetLanguage: English
+    Value: Ryujin is a hydra, cut off one head, and two more appear.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

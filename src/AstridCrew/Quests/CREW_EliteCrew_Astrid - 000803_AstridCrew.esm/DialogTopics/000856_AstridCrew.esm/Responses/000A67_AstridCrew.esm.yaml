@@ -1,0 +1,30 @@
+FormKey: 000A67:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 1474777
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: A few days before his unfortunate demise I told him who I was.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 4054166
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6
+  ResponseText:
+    TargetLanguage: English
+    Value: But he was so immersed in his fantasies that my revelation seemed like just another layer in the elaborate performance.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000888:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTION PHASE
+SubtitlePriority: Low

@@ -1,0 +1,20 @@
+FormKey: 000B30:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13045937
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: I've been a Sharon, a Rachel, a Debbie. Let's go with Astrid this time, sound good? Now answer the question.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00088A:AstridCrew.esm
+INTV: 0x04000000
+StartScenePhase: QUESTION PHASE 2
+SubtitlePriority: Low

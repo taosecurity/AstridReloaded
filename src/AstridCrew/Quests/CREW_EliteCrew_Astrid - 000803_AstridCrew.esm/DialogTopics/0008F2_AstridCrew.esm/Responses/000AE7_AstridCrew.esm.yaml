@@ -1,0 +1,17 @@
+FormKey: 000AE7:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AE8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2411347
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I'll be here, guarding nothing.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,19 @@
+FormKey: 000A9F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AA5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13555074
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.1
+  ResponseText:
+    TargetLanguage: English
+    Value: I'm already lamenting the inevitable icicles forming on my eyelashes.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

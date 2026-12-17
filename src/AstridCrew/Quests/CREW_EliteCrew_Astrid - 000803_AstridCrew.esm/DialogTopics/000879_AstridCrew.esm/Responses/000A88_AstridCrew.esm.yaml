@@ -1,0 +1,28 @@
+FormKey: 000A88:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 4392681
+  ResponseText:
+    TargetLanguage: English
+    Value: Mind if I ask about your past and what led you to become an assassin?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 400
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 450
+StartScene: 00086E:AstridCrew.esm
+INTV: 0x01000000
+StartScenePhase: STARTPHASE
+SubtitlePriority: Low

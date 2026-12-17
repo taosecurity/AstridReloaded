@@ -1,0 +1,17 @@
+FormKey: 000C62:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C65:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 14500910
+  EmotionOut: 5.6333337
+  ResponseText:
+    TargetLanguage: English
+    Value: Rehearsing for your next magic show?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

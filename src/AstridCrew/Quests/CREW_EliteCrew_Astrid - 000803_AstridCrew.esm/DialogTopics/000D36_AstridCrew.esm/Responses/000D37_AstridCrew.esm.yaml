@@ -1,0 +1,22 @@
+FormKey: 000D37:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's go back over something you told me.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 100
+  ComparisonValue: 1
+StartScene: 00087E:AstridCrew.esm
+INTV: 0x01000000
+StartScenePhase: STARTPHASE
+SubtitlePriority: Low

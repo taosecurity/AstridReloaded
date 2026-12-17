@@ -1,0 +1,17 @@
+FormKey: 000C3D:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C3F:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 31522
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Gotcha.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

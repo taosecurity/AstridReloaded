@@ -1,0 +1,12 @@
+FormKey: 000A6D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+SharedDialog: 000B40:AstridCrew.esm
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 600
+StartScenePhase: ''
+SubtitlePriority: Low

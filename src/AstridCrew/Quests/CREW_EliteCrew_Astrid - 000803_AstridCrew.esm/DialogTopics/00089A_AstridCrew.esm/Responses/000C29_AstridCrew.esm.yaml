@@ -1,0 +1,16 @@
+FormKey: 000C29:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C2D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15212332
+  ResponseText:
+    TargetLanguage: English
+    Value: Gracefully done.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

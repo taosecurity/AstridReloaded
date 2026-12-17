@@ -1,0 +1,17 @@
+FormKey: 000A58:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA851:Starfield.esm
+  WEMFile: 13935503
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.2
+  ResponseText:
+    TargetLanguage: English
+    Value: 'Dabbling in the art of transformation? Advice #1, start by getting a better face.'
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

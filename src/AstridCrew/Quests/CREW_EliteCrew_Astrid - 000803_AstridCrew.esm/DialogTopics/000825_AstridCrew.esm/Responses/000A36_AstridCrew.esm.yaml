@@ -1,0 +1,14 @@
+FormKey: 000A36:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 11971941
+  ResponseText:
+    TargetLanguage: English
+    Value: Oh, you're trying to get inside my head now? Wanna learn what I like?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

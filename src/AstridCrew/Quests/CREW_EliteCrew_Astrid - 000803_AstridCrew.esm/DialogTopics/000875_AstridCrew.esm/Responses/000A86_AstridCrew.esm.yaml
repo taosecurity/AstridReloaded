@@ -1,0 +1,22 @@
+FormKey: 000A86:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 3074431
+  ResponseText:
+    TargetLanguage: English
+    Value: What exactly did you do to piss off your previous employer?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 100
+StartScene: 000889:AstridCrew.esm
+INTV: 0x01000000
+StartScenePhase: STARTPHASE
+SubtitlePriority: Low

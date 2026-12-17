@@ -1,0 +1,17 @@
+FormKey: 000C92:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 954058
+  EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Cydonia... rocks and boredom.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

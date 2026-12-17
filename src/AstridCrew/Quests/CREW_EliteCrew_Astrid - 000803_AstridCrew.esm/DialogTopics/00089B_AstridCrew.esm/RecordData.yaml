@@ -1,0 +1,13 @@
+FormKey: 00089B:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Detection
+Subtype: LostToCombat
+SubtypeName: LostToCombat
+TopicInfoList:
+- 000C22:AstridCrew.esm
+- 000C1D:AstridCrew.esm
+- 000C1E:AstridCrew.esm
+- 000C1F:AstridCrew.esm
+- 000C20:AstridCrew.esm
+- 000C21:AstridCrew.esm

@@ -1,0 +1,17 @@
+FormKey: 000C31:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C33:AstridCrew.esm
+Responses:
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 8488410
+  EmotionOut: 1.9000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Chickens on the loose.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000AC8:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 198BC6:Starfield.esm
+  WEMFile: 11585429
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Lucky for you I'm good at what I do.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

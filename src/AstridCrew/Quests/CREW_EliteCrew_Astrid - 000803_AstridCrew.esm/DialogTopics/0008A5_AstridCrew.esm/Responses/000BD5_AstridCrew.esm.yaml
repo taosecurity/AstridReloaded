@@ -1,0 +1,17 @@
+FormKey: 000BD5:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BDF:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 4017555
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: It's too late for you!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

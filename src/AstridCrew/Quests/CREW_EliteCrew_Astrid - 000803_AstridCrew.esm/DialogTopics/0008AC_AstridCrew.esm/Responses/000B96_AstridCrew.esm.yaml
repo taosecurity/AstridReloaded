@@ -1,0 +1,16 @@
+FormKey: 000B96:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B97:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12969719
+  ResponseText:
+    TargetLanguage: English
+    Value: They will regret this!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

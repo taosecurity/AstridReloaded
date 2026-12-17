@@ -1,0 +1,17 @@
+FormKey: 000CB9:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 14353218
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I hope you don't expect me to join your wildlife appreciation club.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

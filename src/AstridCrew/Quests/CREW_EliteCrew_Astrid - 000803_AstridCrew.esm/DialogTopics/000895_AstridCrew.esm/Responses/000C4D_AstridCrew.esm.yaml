@@ -1,0 +1,17 @@
+FormKey: 000C4D:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 10856509
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: I'm not your personal porter.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

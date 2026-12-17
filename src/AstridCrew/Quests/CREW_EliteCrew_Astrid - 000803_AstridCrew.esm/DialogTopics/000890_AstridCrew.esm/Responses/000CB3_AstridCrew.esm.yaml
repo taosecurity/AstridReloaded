@@ -1,0 +1,17 @@
+FormKey: 000CB3:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC6:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11596342
+  EmotionOut: 5.6333337
+  ResponseText:
+    TargetLanguage: English
+    Value: If you were trying to impress me with the vast nothingness, congratulations, you've outdone yourself.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

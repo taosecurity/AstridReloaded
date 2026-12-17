@@ -1,0 +1,17 @@
+FormKey: 000C6E:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 10643450
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Are we collecting danger badges for each landing now?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

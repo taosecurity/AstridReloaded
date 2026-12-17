@@ -1,0 +1,14 @@
+FormKey: 000A5D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 8947950
+  ResponseText:
+    TargetLanguage: English
+    Value: It can't just be about physically transforming only.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

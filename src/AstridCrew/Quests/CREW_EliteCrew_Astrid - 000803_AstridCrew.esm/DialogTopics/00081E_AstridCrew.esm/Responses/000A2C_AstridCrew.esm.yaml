@@ -1,0 +1,31 @@
+FormKey: 000A2C:AstridCrew.esm
+FormVersion: 555
+VirtualMachineAdapter:
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    Script:
+      Name: Fragments:TopicInfos:TIF_CREW_EliteCrew_Astrid_02000A2C
+    OnBegin:
+      ExtraBindDataVersion: 1
+      ScriptName: Fragments:TopicInfos:TIF_CREW_EliteCrew_Astrid_02000A2C
+      FragmentName: Fragment_Begin
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13274606
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: High-profile targets mostly. I'd spy on them, learn every detail of their lives, and then become the perfect companion. It was easy to get close that way.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 200
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

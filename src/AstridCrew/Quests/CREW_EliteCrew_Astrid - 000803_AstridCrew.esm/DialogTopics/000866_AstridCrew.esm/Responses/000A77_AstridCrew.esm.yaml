@@ -1,0 +1,19 @@
+FormKey: 000A77:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C8673:Starfield.esm
+  WEMFile: 15464411
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: What's the alternative? A lifetime of looking over my shoulder, waiting for the next threat to catch up with me?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000885:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTIONPHASE
+SubtitlePriority: Low

@@ -1,0 +1,120 @@
+FormKey: 00088D:AstridCrew.esm
+EditorID: CREW_EliteCrew_Astrid_Pickup
+FormVersion: 555
+VirtualMachineAdapter:
+  ScriptFragments:
+    Script:
+      Name: Fragments:Scenes:SF_CREW_EliteCrew_Astrid_Pi_0200088D
+    PhaseFragments:
+    - Flags:
+      - OnCompletion
+      Index: 1
+      Unknown: 16777216
+      ScriptName: Fragments:Scenes:SF_CREW_EliteCrew_Astrid_Pi_0200088D
+      FragmentName: Fragment_Phase_02_End
+Flags:
+- Interruptable
+- DisableDialogueCamera
+- 0x2000
+Phases:
+- Name: ''
+  EditorWidth: 500
+- Name: ''
+  EditorWidth: 500
+- Name: ''
+  StartConditions:
+  - MutagenObjectType: ConditionFloat
+    Data:
+      MutagenObjectType: GetIsAliasRefConditionData
+      RunOnType: QuestAlias
+      Unknown3: 0
+      FirstParameter: 2
+  EditorWidth: 500
+Actors:
+- Flags:
+  - NoCommandState
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - 0x100
+- ID: 4294967294
+  Flags:
+  - NoCommandState
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - 0x100
+- ID: 1
+  Flags:
+  - NoCommandState
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - 0x100
+- ID: 2
+  Flags:
+  - NoCommandState
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - 0x100
+Actions:
+- MutagenObjectType: DialogueSceneAction
+  Name: ''
+  AliasID: -2
+  Index: 1
+  Flags: []
+  Topic: 0008EC:AstridCrew.esm
+  LoopingMax: 10
+  LoopingMin: 1
+- MutagenObjectType: DialogueSceneAction
+  Name: ''
+  AliasID: 0
+  Index: 2
+  Flags: []
+  StartPhase: 1
+  EndPhase: 1
+  Topic: 0008ED:AstridCrew.esm
+  LoopingMax: 10
+  LoopingMin: 1
+- MutagenObjectType: DialogueSceneAction
+  Name: ''
+  AliasID: 2
+  Index: 3
+  Flags:
+  - UseDialogueSubtype
+  StartPhase: 2
+  EndPhase: 2
+  Topic: 0008EE:AstridCrew.esm
+  LoopingMax: 10
+  LoopingMin: 1
+  DialogueSubtype: 27071D:Starfield.esm
+- MutagenObjectType: DialogueSceneAction
+  Name: ''
+  AliasID: 1
+  Index: 4
+  Flags:
+  - UseDialogueSubtype
+  StartPhase: 2
+  EndPhase: 2
+  Topic: 0008EF:AstridCrew.esm
+  LoopingMax: 10
+  LoopingMin: 1
+  DialogueSubtype: 27071D:Starfield.esm
+Quest: 000803:AstridCrew.esm
+LastActionIndex: 4
+VNAM: 0x0300000003000000030000000300000003000000
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    FirstParameter: 000801:AstridCrew.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: IsTrueForConditionFormConditionData
+    FirstParameter: 270723:Starfield.esm
+  ComparisonValue: 1
+BOLV: '[]'
+Index: 5
+SCPI: 0x3B00

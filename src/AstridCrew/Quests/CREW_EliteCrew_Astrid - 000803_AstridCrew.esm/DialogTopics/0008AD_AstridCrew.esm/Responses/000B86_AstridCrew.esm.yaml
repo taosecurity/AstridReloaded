@@ -1,0 +1,16 @@
+FormKey: 000B86:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12185354
+  ResponseText:
+    TargetLanguage: English
+    Value: They should've stayed home.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,14 @@
+FormKey: 000A70:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 16247637
+  ResponseText:
+    TargetLanguage: English
+    Value: Remind me not to invite you to any ethical debates.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

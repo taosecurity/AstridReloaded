@@ -1,0 +1,20 @@
+FormKey: 000CA7:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 253578
+  EmotionOut: 0.13333334
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Was it too much to ask for a place that doesn't need a spacesuit? My wardrobe is suffering.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

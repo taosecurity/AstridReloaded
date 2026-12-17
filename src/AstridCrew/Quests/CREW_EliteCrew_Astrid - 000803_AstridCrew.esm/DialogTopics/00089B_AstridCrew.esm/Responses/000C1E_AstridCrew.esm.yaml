@@ -1,0 +1,17 @@
+FormKey: 000C1E:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C22:AstridCrew.esm
+Responses:
+- Emotion: 0FDC77:Starfield.esm
+  WEMFile: 1531663
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Ready for another round?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

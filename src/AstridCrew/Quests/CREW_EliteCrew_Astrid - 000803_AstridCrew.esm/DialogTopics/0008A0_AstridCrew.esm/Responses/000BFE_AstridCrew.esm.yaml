@@ -1,0 +1,17 @@
+FormKey: 000BFE:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BFF:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 8647576
+  EmotionOut: 3.2333336
+  ResponseText:
+    TargetLanguage: English
+    Value: Get down!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C9D:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC4:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9389835
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Back in Akila City, where the horizon stretches as far as my list of aliases.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,20 @@
+FormKey: 000CBF:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 10820645
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: A planet full of life. Just wish it came with subtitles for the creatures.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

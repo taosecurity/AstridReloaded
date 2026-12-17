@@ -1,0 +1,16 @@
+FormKey: 000B94:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B97:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11371908
+  ResponseText:
+    TargetLanguage: English
+    Value: Time for fireworks.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

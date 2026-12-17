@@ -1,0 +1,17 @@
+FormKey: 000C8B:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12901248
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: A homecoming of sorts, but the welcome might be less than warm this time.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

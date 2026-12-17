@@ -1,0 +1,18 @@
+FormKey: 000B3A:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 4252492
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.933334
+  ResponseText:
+    TargetLanguage: English
+    Value: If you're here to shower me with compliments, save it. I've heard it all.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

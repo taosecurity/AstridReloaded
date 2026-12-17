@@ -1,0 +1,12 @@
+FormKey: 000AEE:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+EditorID: CREW_Astrid_RecruitRepeatSceneGroup
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 768
+StartScenePhase: ''
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

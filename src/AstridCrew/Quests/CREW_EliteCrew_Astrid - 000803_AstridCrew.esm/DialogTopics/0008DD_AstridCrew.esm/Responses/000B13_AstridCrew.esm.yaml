@@ -1,0 +1,14 @@
+FormKey: 000B13:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 15736362
+  ResponseText:
+    TargetLanguage: English
+    Value: You did what now?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

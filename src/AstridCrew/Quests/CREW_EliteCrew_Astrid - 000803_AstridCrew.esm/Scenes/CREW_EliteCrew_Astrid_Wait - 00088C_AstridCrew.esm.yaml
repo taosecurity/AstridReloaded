@@ -1,0 +1,73 @@
+FormKey: 00088C:AstridCrew.esm
+EditorID: CREW_EliteCrew_Astrid_Wait
+FormVersion: 555
+VirtualMachineAdapter:
+  ScriptFragments:
+    Script:
+      Name: Fragments:Scenes:SF_CREW_EliteCrew_Astrid_Wa_0200088C
+    PhaseFragments:
+    - Flags:
+      - OnCompletion
+      Index: 1
+      Unknown: 16777216
+      ScriptName: Fragments:Scenes:SF_CREW_EliteCrew_Astrid_Wa_0200088C
+      FragmentName: Fragment_Phase_02_End
+Flags:
+- Interruptable
+- DisableDialogueCamera
+- 0x2000
+Phases:
+- Name: ''
+  EditorWidth: 500
+- Name: ''
+  EditorWidth: 500
+Actors:
+- Flags:
+  - NoCommandState
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - 0x100
+- ID: 4294967294
+  Flags:
+  - NoCommandState
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - 0x100
+Actions:
+- MutagenObjectType: DialogueSceneAction
+  Name: ''
+  AliasID: 0
+  Index: 1
+  Flags: []
+  StartPhase: 1
+  EndPhase: 1
+  Topic: 0008F2:AstridCrew.esm
+  LoopingMax: 10
+  LoopingMin: 1
+- MutagenObjectType: DialogueSceneAction
+  Name: ''
+  AliasID: -2
+  Index: 2
+  Flags: []
+  Topic: 0008F3:AstridCrew.esm
+  LoopingMax: 10
+  LoopingMin: 1
+Quest: 000803:AstridCrew.esm
+LastActionIndex: 2
+VNAM: 0x0300000003000000030000000300000003000000
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    FirstParameter: 000801:AstridCrew.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: IsTrueForConditionFormConditionData
+    FirstParameter: 270725:Starfield.esm
+  ComparisonValue: 1
+BOLV: '[]'
+Index: 4
+SCPI: 0x5A00

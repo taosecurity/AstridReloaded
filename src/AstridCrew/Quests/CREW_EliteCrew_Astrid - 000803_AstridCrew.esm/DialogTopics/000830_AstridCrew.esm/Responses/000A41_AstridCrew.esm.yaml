@@ -1,0 +1,14 @@
+FormKey: 000A41:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 4749305
+  ResponseText:
+    TargetLanguage: English
+    Value: How much do your services cost?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,19 @@
+FormKey: 000ABE:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000ABD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7395532
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Are you ignoring me or something?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

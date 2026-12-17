@@ -1,0 +1,16 @@
+FormKey: 000C27:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C2D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5664191
+  ResponseText:
+    TargetLanguage: English
+    Value: They won't be bothering us anymore.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

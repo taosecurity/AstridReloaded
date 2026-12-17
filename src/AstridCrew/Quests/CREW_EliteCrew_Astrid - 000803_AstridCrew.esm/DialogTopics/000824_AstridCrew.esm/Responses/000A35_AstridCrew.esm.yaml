@@ -1,0 +1,22 @@
+FormKey: 000A35:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA851:Starfield.esm
+  WEMFile: 12150941
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 9.400001
+  ResponseText:
+    TargetLanguage: English
+    Value: You want me to believe you had me all figured out, just by walking in that room?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 810
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

@@ -1,0 +1,16 @@
+FormKey: 000AA8:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AB0:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7828903
+  ResponseText:
+    TargetLanguage: English
+    Value: No mercy for you.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000BFB:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BFF:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 11946382
+  EmotionOut: 3.766667
+  ResponseText:
+    TargetLanguage: English
+    Value: Careful!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

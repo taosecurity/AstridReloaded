@@ -1,0 +1,19 @@
+FormKey: 000B59:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B5D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 16621830
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: I've been talking, but it seems like the voicemail in your mind is full.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

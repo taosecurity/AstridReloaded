@@ -1,0 +1,14 @@
+FormKey: 000A23:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 1479613
+  ResponseText:
+    TargetLanguage: English
+    Value: There are things I want to know.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

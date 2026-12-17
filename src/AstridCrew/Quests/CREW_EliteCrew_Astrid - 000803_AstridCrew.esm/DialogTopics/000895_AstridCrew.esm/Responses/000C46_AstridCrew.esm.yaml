@@ -1,0 +1,17 @@
+FormKey: 000C46:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7781252
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I don't need your stuff.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

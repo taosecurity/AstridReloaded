@@ -1,0 +1,38 @@
+FormKey: 000D22:AstridCrew.esm
+FormVersion: 555
+VirtualMachineAdapter:
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    Script:
+      Name: Fragments:TopicInfos:TIF_CREW_EliteCrew_Astrid_Persuade
+    OnBegin:
+      ExtraBindDataVersion: 1
+      ScriptName: Fragments:TopicInfos:TIF_CREW_EliteCrew_Astrid_Persuade
+      FragmentName: Fragment_Won
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 11425115
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Well, the world is a complicated place. No reason a couple of not-so-good people can't come to a mutually beneficial agreement.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThanOrEqualTo
+  Data:
+    MutagenObjectType: GetPerkRankConditionData
+    RunOnType: Reference
+    Reference: 000014:Starfield.esm
+    FirstParameter: 22EC82:Starfield.esm
+  ComparisonValue: 4
+StartScene: 00088A:AstridCrew.esm
+INTV: 0x06000000
+StartScenePhase: QUESTION PHASE 3
+SubtitlePriority: Low

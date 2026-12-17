@@ -1,0 +1,17 @@
+FormKey: 000C59:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C5A:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7306569
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: I've had worse.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

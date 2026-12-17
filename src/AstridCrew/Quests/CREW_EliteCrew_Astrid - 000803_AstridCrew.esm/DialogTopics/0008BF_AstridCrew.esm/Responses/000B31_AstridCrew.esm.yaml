@@ -1,0 +1,14 @@
+FormKey: 000B31:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 8150651
+  ResponseText:
+    TargetLanguage: English
+    Value: I don't suppose you'll tell me your name?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

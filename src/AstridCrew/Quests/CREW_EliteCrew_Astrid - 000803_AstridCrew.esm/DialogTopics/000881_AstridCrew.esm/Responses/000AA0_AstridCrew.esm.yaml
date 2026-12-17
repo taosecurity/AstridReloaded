@@ -1,0 +1,19 @@
+FormKey: 000AA0:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AA5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7542606
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6
+  ResponseText:
+    TargetLanguage: English
+    Value: I suppose there's a certain charm in frostbitten extremities.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

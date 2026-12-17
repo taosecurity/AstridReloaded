@@ -1,0 +1,33 @@
+FormKey: 000A7B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 114CC3:Starfield.esm
+  WEMFile: 13845083
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Taking down Ryujin isn't just about revenge; it's about freedom. Freedom from their constant pursuit. It's the only way I'll ever be truly liberated.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: None
+  WEMFile: 13845084
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I don't expect you to follow me. Though I will admit, after everything, a tiny part of me wishes you did.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 830
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

@@ -1,0 +1,14 @@
+FormKey: 000B39:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 14065309
+  ResponseText:
+    TargetLanguage: English
+    Value: Mind if I join you for a moment?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

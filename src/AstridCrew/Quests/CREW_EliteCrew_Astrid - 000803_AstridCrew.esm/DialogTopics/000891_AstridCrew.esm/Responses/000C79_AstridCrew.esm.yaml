@@ -1,0 +1,17 @@
+FormKey: 000C79:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C7B:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11754514
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: No-no, I'll just stand back and watch the struggle.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

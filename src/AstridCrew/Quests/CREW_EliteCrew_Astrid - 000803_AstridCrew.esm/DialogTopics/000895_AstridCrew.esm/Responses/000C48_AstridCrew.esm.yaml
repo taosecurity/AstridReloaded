@@ -1,0 +1,17 @@
+FormKey: 000C48:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 277039
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: It better not be junk.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

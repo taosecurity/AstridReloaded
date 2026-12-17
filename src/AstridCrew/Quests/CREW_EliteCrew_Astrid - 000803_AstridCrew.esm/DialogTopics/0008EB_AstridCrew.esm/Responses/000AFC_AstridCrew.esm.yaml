@@ -1,0 +1,17 @@
+FormKey: 000AFC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B01:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 146891
+  EmotionOut: 10.000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Oh, joy.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000BDC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BDF:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 15442984
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: You're keeping me waiting!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

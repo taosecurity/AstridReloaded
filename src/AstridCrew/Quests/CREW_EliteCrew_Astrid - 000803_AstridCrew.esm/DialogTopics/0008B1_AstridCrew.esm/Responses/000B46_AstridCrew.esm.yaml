@@ -1,0 +1,15 @@
+FormKey: 000B46:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 15936565
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: You can't make me do that.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

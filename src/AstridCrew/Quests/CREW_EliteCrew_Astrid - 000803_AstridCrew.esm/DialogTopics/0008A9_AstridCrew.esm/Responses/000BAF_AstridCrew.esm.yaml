@@ -1,0 +1,16 @@
+FormKey: 000BAF:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BB8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2577055
+  ResponseText:
+    TargetLanguage: English
+    Value: The enemy's repaired their weapon!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

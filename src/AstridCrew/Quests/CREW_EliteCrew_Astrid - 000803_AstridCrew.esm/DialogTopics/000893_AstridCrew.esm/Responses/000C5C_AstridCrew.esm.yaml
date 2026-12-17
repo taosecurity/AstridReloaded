@@ -1,0 +1,17 @@
+FormKey: 000C5C:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C65:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7072340
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Is this the part where you make the spaceship disappear?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

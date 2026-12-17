@@ -1,0 +1,19 @@
+FormKey: 000AC0:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000ABD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12292463
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Am I to assume you don't need the credits?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

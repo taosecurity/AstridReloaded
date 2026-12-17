@@ -1,0 +1,20 @@
+FormKey: 000C95:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9017301
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 7.3
+  ResponseText:
+    TargetLanguage: English
+    Value: There's only so much excitement you can find among rocks and machinery.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

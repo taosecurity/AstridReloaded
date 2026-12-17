@@ -1,0 +1,17 @@
+FormKey: 000C15:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C16:AstridCrew.esm
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 3239621
+  EmotionOut: 3.7000003
+  ResponseText:
+    TargetLanguage: English
+    Value: We've got eyes on us.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

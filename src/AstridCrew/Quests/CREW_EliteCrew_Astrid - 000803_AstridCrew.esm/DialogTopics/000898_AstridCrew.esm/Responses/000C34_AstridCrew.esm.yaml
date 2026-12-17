@@ -1,0 +1,17 @@
+FormKey: 000C34:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C39:AstridCrew.esm
+Responses:
+- Emotion: 0C8673:Starfield.esm
+  WEMFile: 10397321
+  EmotionOut: 1.8666668
+  ResponseText:
+    TargetLanguage: English
+    Value: Just the wind? Disappointing.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

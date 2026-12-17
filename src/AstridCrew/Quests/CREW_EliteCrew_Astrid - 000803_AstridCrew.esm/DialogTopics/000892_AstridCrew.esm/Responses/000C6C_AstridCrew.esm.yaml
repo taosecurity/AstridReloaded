@@ -1,0 +1,17 @@
+FormKey: 000C6C:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 14747984
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Did you forget your hazard magnet in your pocket?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

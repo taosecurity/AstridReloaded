@@ -1,0 +1,17 @@
+FormKey: 000AEA:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AEE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5636686
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: What's the job?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

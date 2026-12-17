@@ -1,0 +1,16 @@
+FormKey: 000B25:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 64
+Responses:
+- Emotion: 0FDC77:Starfield.esm
+  WEMFile: 11498692
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: You think it's going to be that simple to walk away now? See you again soon.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

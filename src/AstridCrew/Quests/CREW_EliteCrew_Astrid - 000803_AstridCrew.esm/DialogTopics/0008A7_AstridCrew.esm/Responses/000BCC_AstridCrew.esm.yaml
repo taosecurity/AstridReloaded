@@ -1,0 +1,16 @@
+FormKey: 000BCC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BCE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2594595
+  ResponseText:
+    TargetLanguage: English
+    Value: Enemy weapon's offline!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

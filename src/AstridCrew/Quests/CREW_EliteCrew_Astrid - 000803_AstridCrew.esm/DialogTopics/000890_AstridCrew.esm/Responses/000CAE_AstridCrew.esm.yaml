@@ -1,0 +1,20 @@
+FormKey: 000CAE:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC6:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7029931
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.866667
+  ResponseText:
+    TargetLanguage: English
+    Value: A barren rock. Reminds me of my last relationship.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

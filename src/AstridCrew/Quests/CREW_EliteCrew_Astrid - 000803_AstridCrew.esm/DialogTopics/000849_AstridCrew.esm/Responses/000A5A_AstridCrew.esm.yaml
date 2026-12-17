@@ -1,0 +1,19 @@
+FormKey: 000A5A:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA84E:Starfield.esm
+  WEMFile: 6867797
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6
+  ResponseText:
+    TargetLanguage: English
+    Value: Well, you know, a girl's gotta maintain that flawless assassin chic everyone in the underworld is raving about.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086C:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTIONPHASE
+SubtitlePriority: Low

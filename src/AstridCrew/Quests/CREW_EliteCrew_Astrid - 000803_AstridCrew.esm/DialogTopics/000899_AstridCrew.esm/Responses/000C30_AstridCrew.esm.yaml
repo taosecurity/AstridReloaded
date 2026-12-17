@@ -1,0 +1,17 @@
+FormKey: 000C30:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C33:AstridCrew.esm
+Responses:
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 13485046
+  EmotionOut: 1.8666668
+  ResponseText:
+    TargetLanguage: English
+    Value: Fleeing from fate.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,14 @@
+FormKey: 000AC9:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 1523009
+  ResponseText:
+    TargetLanguage: English
+    Value: Well, I ain't one to turn down a pile of credits.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

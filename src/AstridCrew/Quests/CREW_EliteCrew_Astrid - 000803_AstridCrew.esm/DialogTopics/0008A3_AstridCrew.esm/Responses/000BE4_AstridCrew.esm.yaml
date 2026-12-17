@@ -1,0 +1,17 @@
+FormKey: 000BE4:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BF1:AstridCrew.esm
+Responses:
+- Emotion: 100286:Starfield.esm
+  WEMFile: 1788883
+  EmotionOut: 2.6666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Lucky shot.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C35:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C39:AstridCrew.esm
+Responses:
+- Emotion: 0C8673:Starfield.esm
+  WEMFile: 8900310
+  EmotionOut: 1.8666668
+  ResponseText:
+    TargetLanguage: English
+    Value: Must be the space mice again.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

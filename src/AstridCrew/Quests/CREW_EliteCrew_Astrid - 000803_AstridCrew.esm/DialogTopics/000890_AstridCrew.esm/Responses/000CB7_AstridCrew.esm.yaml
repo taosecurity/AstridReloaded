@@ -1,0 +1,20 @@
+FormKey: 000CB7:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC6:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13343569
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Fantastic. Another place where the only thing echoing back at me is my own annoyance.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

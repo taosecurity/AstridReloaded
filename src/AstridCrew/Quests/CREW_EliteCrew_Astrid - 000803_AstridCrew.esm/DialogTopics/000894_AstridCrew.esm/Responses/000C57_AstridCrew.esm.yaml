@@ -1,0 +1,17 @@
+FormKey: 000C57:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C5A:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 595108
+  EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Enough with the coddling.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

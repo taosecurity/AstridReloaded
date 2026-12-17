@@ -1,0 +1,17 @@
+FormKey: 000C65:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+EditorID: CREW_Astrid_UseStarbornPower
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 768
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetGlobalValueConditionData
+    FirstParameter: 0622C2:Starfield.esm
+StartScenePhase: ''
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

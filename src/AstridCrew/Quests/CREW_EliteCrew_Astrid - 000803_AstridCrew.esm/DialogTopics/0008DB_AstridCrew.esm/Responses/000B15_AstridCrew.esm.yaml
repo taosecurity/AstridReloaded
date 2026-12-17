@@ -1,0 +1,14 @@
+FormKey: 000B15:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 12620581
+  ResponseText:
+    TargetLanguage: English
+    Value: You slipped up and your plan didn't work out, huh?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,11 @@
+FormKey: 0008A4:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Combat
+Subtype: PowerAttack
+SubtypeName: PowerAttack
+TopicInfoList:
+- 000BE3:AstridCrew.esm
+- 000BE0:AstridCrew.esm
+- 000BE1:AstridCrew.esm
+- 000BE1:AstridCrew.esm

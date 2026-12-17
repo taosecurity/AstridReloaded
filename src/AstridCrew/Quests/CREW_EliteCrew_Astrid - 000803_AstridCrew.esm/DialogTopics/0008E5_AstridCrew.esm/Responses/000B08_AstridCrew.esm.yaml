@@ -1,0 +1,23 @@
+FormKey: 000B08:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 14425459
+  EmotionOut: 0.10000001
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.9333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Your brain is like a fast food joint, small menu, quick service. I'll stick with the gourmet options.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: 352
+  OnEnd: 400
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

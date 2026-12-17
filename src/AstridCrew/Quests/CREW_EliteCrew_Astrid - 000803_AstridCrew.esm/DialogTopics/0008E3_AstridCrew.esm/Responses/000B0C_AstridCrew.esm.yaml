@@ -1,0 +1,26 @@
+FormKey: 000B0C:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 198BC6:Starfield.esm
+  WEMFile: 7745375
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: We've been through this. Unlike you, I like going for some style points, I'm not satisfied with just shooting someone in the head.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 352
+  ComparisonValue: 1
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

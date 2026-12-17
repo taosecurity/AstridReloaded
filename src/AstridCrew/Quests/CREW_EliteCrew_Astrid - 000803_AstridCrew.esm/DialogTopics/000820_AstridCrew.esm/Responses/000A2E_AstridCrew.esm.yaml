@@ -1,0 +1,26 @@
+FormKey: 000A2E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 10593888
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: You scratch my back, and I make sure no one's scratching yours with a knife.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 14
+  ComparisonValue: 1
+StartScene: 00086D:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTIONPHASE
+SubtitlePriority: Low

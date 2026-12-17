@@ -1,0 +1,17 @@
+FormKey: 000C99:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11346538
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: This isn't exactly the glamorous setting for an assassin.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

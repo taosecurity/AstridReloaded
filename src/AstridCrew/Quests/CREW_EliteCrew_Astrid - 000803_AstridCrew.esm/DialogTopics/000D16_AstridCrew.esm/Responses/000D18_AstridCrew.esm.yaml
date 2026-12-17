@@ -1,0 +1,17 @@
+FormKey: 000D18:AstridCrew.esm
+FormVersion: 555
+VirtualMachineAdapter:
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    Script:
+      Name: Fragments:TopicInfos:TIF_CREW_EliteCrew_Astrid_Favor
+    OnBegin:
+      ExtraBindDataVersion: 1
+      ScriptName: Fragments:TopicInfos:TIF_CREW_EliteCrew_Astrid_Favor
+      FragmentName: Fragment_Begin
+Flags:
+  Flags: 2
+SharedDialog: 000B41:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: ''
+SubtitlePriority: Low

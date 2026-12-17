@@ -1,0 +1,14 @@
+FormKey: 000A29:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 15778062
+  ResponseText:
+    TargetLanguage: English
+    Value: Ryujin doesn't play by the rules. They'll come at us both with everything they've got.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

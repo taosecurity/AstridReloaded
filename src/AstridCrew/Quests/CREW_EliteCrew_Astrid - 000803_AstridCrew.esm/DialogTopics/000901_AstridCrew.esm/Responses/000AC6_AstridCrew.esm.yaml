@@ -1,0 +1,14 @@
+FormKey: 000AC6:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 12601362
+  ResponseText:
+    TargetLanguage: English
+    Value: You are so kind.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

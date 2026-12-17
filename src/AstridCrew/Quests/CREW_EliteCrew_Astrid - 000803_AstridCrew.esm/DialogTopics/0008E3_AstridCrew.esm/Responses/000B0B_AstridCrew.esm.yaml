@@ -1,0 +1,26 @@
+FormKey: 000B0B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 10702070
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 4.9333334
+  ResponseText:
+    TargetLanguage: English
+    Value: If you are asking to see if I've changed my mind. The answer is, no. Keep the haphazard killings to yourself.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 351
+  ComparisonValue: 1
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000ACE:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 9756320
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 3.2333336
+  ResponseText:
+    TargetLanguage: English
+    Value: Just be grateful you're on the receiving end.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

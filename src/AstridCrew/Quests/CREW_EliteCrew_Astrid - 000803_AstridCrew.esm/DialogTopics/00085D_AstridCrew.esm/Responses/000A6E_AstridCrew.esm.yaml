@@ -1,0 +1,14 @@
+FormKey: 000A6E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 4063140
+  ResponseText:
+    TargetLanguage: English
+    Value: I agree, survival has a way of making morality seem like a waste of energy.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

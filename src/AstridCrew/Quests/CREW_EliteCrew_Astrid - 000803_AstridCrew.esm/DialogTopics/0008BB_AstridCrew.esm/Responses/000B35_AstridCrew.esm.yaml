@@ -1,0 +1,14 @@
+FormKey: 000B35:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 3321692
+  ResponseText:
+    TargetLanguage: English
+    Value: If that outline in your dress is a knife, it's safe to say you came here for more than a drink.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

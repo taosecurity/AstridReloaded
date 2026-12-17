@@ -1,0 +1,20 @@
+FormKey: 000D04:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CFE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9321816
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.933334
+  ResponseText:
+    TargetLanguage: English
+    Value: The hotel's reputation isn't the only thing that's killer here.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

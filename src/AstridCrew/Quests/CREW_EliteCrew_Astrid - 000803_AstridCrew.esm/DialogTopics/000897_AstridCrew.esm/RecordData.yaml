@@ -1,0 +1,13 @@
+FormKey: 000897:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Detection
+Subtype: AlertToCombat
+SubtypeName: AlertToCombat
+TopicInfoList:
+- 000C3F:AstridCrew.esm
+- 000C3A:AstridCrew.esm
+- 000C3B:AstridCrew.esm
+- 000C3C:AstridCrew.esm
+- 000C3D:AstridCrew.esm
+- 000C3E:AstridCrew.esm

@@ -1,0 +1,17 @@
+FormKey: 000CA2:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC4:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4108063
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Ah, Akila City, I've left my mark here more times than I can count.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,20 @@
+FormKey: 000C0F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C10:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 10842431
+  EmotionOut: 3.5333335
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 4.1000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Adorable, they think they're a threat.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

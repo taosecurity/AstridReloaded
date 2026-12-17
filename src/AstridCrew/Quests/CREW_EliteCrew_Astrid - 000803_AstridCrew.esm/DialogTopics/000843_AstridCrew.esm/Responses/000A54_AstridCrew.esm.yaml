@@ -1,0 +1,14 @@
+FormKey: 000A54:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 16127448
+  ResponseText:
+    TargetLanguage: English
+    Value: You really know how to pick 'em, don't you? What made you think you can pull it off?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

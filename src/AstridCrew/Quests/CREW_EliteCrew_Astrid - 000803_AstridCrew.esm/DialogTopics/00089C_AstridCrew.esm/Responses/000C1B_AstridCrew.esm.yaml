@@ -1,0 +1,17 @@
+FormKey: 000C1B:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C1C:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 874572
+  EmotionOut: 7.0000005
+  ResponseText:
+    TargetLanguage: English
+    Value: Brave exit, weaklings.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,14 @@
+FormKey: 000A7A:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 11938233
+  ResponseText:
+    TargetLanguage: English
+    Value: I'm not one to shy away from a fight, but let's be realistic. Ryujin has resources, connections, and a long list of hitmen still willing to work for them.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

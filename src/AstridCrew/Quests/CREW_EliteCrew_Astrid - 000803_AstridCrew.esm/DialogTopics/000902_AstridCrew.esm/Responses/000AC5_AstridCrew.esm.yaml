@@ -1,0 +1,17 @@
+FormKey: 000AC5:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FDC77:Starfield.esm
+  WEMFile: 10705749
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 3.2333336
+  ResponseText:
+    TargetLanguage: English
+    Value: We're on the same team, for now.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

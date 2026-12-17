@@ -1,0 +1,16 @@
+FormKey: 000C26:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C2D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13218396
+  ResponseText:
+    TargetLanguage: English
+    Value: Subdued and conquered.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

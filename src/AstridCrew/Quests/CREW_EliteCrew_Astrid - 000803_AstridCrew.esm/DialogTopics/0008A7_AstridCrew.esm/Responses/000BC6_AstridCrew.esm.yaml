@@ -1,0 +1,16 @@
+FormKey: 000BC6:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BCE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6886337
+  ResponseText:
+    TargetLanguage: English
+    Value: The enemy just lost a weapon!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

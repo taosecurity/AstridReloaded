@@ -1,0 +1,17 @@
+FormKey: 000C66:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5683938
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I hope you've got a life-insurance I can claim after you die in here.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

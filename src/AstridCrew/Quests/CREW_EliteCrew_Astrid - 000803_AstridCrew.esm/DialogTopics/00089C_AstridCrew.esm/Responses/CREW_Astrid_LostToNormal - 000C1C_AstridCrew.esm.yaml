@@ -1,0 +1,13 @@
+FormKey: 000C1C:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+EditorID: CREW_Astrid_LostToNormal
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 768
+StartScenePhase: ''
+ResetGlobal: 1B4C0A:Starfield.esm
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

@@ -1,0 +1,17 @@
+FormKey: 000C9F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC4:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7577865
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: "Akila City's weather forecast: dusty with a chance of unfortunate murder."
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C80:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7705933
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Time to add a touch of menace to this little utopia.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

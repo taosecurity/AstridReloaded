@@ -1,0 +1,22 @@
+FormKey: 000A6F:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 18E865:Starfield.esm
+  WEMFile: 4910724
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.766667
+  ResponseText:
+    TargetLanguage: English
+    Value: Well, well, well, I must admit, your lack of moral baggage is refreshing.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 600
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

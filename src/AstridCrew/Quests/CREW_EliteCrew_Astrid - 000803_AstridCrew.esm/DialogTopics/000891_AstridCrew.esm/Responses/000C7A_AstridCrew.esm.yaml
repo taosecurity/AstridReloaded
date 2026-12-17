@@ -1,0 +1,17 @@
+FormKey: 000C7A:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C7B:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 5109753
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Next time, I'll bring you a shopping cart.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

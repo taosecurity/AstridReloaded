@@ -1,0 +1,17 @@
+FormKey: 000BED:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BF1:AstridCrew.esm
+Responses:
+- Emotion: 100286:Starfield.esm
+  WEMFile: 12916387
+  EmotionOut: 2.766667
+  ResponseText:
+    TargetLanguage: English
+    Value: Come on, hit me like you mean it!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

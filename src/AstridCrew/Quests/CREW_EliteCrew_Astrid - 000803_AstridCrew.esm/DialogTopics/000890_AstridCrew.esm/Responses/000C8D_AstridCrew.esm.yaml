@@ -1,0 +1,17 @@
+FormKey: 000C8D:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: 0FA84E:Starfield.esm
+  WEMFile: 9852267
+  EmotionOut: 9
+  ResponseText:
+    TargetLanguage: English
+    Value: Neon, my neon-lit labyrinth of secrets, how I've missed you.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

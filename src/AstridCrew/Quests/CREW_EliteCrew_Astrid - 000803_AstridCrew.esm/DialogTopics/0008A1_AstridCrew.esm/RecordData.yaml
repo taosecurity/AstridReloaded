@@ -1,0 +1,13 @@
+FormKey: 0008A1:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Combat
+Subtype: BleedOut
+SubtypeName: BleedOut
+TopicInfoList:
+- 000BF9:AstridCrew.esm
+- 000BF4:AstridCrew.esm
+- 000BF5:AstridCrew.esm
+- 000BF6:AstridCrew.esm
+- 000BF7:AstridCrew.esm
+- 000BF8:AstridCrew.esm

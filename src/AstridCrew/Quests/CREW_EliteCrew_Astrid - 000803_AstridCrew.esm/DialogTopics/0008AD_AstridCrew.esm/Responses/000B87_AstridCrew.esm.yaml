@@ -1,0 +1,16 @@
+FormKey: 000B87:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6526772
+  ResponseText:
+    TargetLanguage: English
+    Value: They dared challenge us? Fools.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C8A:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 14572146
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: My playground turned minefield.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,18 @@
+FormKey: 000B29:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 13926737
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.43333337
+  ResponseText:
+    TargetLanguage: English
+    Value: And why should I believe this isn't some elaborate trap?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

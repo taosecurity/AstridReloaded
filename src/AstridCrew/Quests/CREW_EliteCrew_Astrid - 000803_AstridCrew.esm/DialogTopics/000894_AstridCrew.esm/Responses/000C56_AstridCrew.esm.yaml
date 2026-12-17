@@ -1,0 +1,17 @@
+FormKey: 000C56:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C5A:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4529969
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I don't need pampering.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

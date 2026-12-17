@@ -1,0 +1,16 @@
+FormKey: 000B9D:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BAD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 16006323
+  ResponseText:
+    TargetLanguage: English
+    Value: We have to get the shield online!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

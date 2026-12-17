@@ -1,0 +1,17 @@
+FormKey: 000AF0:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AF5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13899545
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Enough waiting.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

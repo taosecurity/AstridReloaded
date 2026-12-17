@@ -1,0 +1,17 @@
+FormKey: 000BDB:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BDF:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 13884085
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Wanna die painfully, huh?!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

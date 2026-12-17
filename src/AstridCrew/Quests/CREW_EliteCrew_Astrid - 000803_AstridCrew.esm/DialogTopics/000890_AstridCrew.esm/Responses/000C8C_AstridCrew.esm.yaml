@@ -1,0 +1,27 @@
+FormKey: 000C8C:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15881122
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: The city of sharp suits and sharper claws. Let's be cautious.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 100
+  ComparisonValue: 1
+StartScenePhase: ''
+SubtitlePriority: Low

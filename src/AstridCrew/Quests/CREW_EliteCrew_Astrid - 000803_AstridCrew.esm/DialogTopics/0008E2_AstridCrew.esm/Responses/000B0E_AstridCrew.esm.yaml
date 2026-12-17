@@ -1,0 +1,23 @@
+FormKey: 000B0E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA84E:Starfield.esm
+  WEMFile: 9877928
+  EmotionOut: 8.266667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.1
+  ResponseText:
+    TargetLanguage: English
+    Value: Big and flashy, huh? Because nothing says 'professional' like leaving a trail of glitter and exploding cars.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: 351
+  OnEnd: 400
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

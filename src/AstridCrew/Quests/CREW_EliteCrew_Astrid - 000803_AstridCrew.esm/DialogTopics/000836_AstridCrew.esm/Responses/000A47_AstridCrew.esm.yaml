@@ -1,0 +1,28 @@
+FormKey: 000A47:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA849:Starfield.esm
+  WEMFile: 16558251
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: You've got a charming way with words. Let me clarify something for you. Stupid is being tied down by rules and playing puppet to an organization like Ryujin.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 114CC3:Starfield.esm
+  WEMFile: 13622291
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 8.3
+  ResponseText:
+    TargetLanguage: English
+    Value: If somebody pays well to kill the CEO's kid, I'll kill the kid and clock in the next morning like nothing ever happened.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

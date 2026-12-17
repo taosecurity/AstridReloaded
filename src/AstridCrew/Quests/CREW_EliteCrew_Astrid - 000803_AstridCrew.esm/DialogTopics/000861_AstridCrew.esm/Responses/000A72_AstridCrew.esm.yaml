@@ -1,0 +1,14 @@
+FormKey: 000A72:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 10177512
+  ResponseText:
+    TargetLanguage: English
+    Value: No limits at all? Not even a twinge of conscience?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C53:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4325559
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Sure, I'll fill my bag with your junk...
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

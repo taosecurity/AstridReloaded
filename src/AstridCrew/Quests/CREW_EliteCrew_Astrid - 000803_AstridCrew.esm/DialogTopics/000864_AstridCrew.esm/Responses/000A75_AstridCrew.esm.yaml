@@ -1,0 +1,30 @@
+FormKey: 000A75:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 114CC3:Starfield.esm
+  WEMFile: 6830130
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.1
+  ResponseText:
+    TargetLanguage: English
+    Value: You've got a ship, I've got my skills. Together, we can hit Ryujin both on land and in space. Nowhere will be safe for them.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+- Emotion: 0C866F:Starfield.esm
+  WEMFile: 6830131
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.1
+  ResponseText:
+    TargetLanguage: English
+    Value: What do you say... partner.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000885:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTIONPHASE
+SubtitlePriority: Low

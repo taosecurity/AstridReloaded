@@ -1,0 +1,18 @@
+FormKey: 000C45:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+EditorID: CREW_EliteUnassigned_Astrid
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 768
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    FirstParameter: 000801:AstridCrew.esm
+  ComparisonValue: 1
+StartScenePhase: ''
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

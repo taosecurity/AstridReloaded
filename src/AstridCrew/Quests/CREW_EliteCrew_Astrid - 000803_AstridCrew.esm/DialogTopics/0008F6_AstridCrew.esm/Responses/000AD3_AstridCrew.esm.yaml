@@ -1,0 +1,19 @@
+FormKey: 000AD3:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AD1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1390035
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Don't ask twice.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

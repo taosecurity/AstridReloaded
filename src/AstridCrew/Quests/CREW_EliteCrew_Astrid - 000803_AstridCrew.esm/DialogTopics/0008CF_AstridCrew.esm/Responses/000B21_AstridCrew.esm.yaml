@@ -1,0 +1,20 @@
+FormKey: 000B21:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 18E864:Starfield.esm
+  WEMFile: 16335116
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: I let you do what you want and you let me do what I want? Sounds tempting...
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00088A:AstridCrew.esm
+INTV: 0x06000000
+StartScenePhase: QUESTION PHASE 3
+SubtitlePriority: Low

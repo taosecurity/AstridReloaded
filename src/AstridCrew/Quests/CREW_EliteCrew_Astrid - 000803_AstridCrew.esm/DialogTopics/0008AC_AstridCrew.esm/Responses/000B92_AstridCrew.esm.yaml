@@ -1,0 +1,16 @@
+FormKey: 000B92:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B97:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15364894
+  ResponseText:
+    TargetLanguage: English
+    Value: Weapons hot!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

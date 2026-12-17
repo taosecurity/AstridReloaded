@@ -1,0 +1,14 @@
+FormKey: 000A64:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 8736612
+  ResponseText:
+    TargetLanguage: English
+    Value: Enigmatic researcher, huh? Sounds like a peculiar match.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

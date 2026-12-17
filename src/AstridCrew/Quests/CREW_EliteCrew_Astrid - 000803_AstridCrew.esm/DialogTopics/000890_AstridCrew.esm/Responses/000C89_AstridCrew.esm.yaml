@@ -1,0 +1,17 @@
+FormKey: 000C89:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2547040
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Neon, my love and my nemesis.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

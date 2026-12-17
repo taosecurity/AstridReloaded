@@ -1,0 +1,18 @@
+FormKey: 000BB8:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+EditorID: CREW_Astrid_SpaceshipEnemyWeaponsRepaired
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 768
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: HasKeywordConditionData
+    RunOnType: Target
+    FirstParameter: 05E6B8:Starfield.esm
+StartScenePhase: ''
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

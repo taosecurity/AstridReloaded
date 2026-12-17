@@ -1,0 +1,14 @@
+FormKey: 000A6B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 2469334
+  ResponseText:
+    TargetLanguage: English
+    Value: This sounds awfully familiar, like that one TV show. Was any of what you said true?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

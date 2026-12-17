@@ -1,0 +1,17 @@
+FormKey: 000D44:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B3F:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 11391044
+  EmotionOut: 4.72
+  ResponseText:
+    TargetLanguage: English
+    Value: Talk to someone who isn't mad at you. That rules out... well, me.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

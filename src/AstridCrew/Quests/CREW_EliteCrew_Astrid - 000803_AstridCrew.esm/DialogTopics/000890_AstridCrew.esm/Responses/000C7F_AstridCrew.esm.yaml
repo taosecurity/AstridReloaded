@@ -1,0 +1,17 @@
+FormKey: 000C7F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4319475
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: This paradise is in need of a reality check. Shall we?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

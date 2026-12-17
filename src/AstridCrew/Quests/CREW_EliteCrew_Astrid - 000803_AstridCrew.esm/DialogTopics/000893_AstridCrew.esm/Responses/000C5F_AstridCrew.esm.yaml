@@ -1,0 +1,17 @@
+FormKey: 000C5F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C65:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2104703
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Do you do birthday parties?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

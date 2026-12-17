@@ -1,0 +1,21 @@
+FormKey: 000B2E:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA849:Starfield.esm
+  WEMFile: 15363158
+  EmotionOut: 1.5666667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.6666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Ryujin's lackey has a proposition?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 11
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,10 @@
+FormKey: 000CF9:AstridCrew.esm
+EditorID: COM_Crew_GiveItemList_Assassination
+FormVersion: 555
+MaxCount: 0
+Entries:
+- Level: 1
+  Reference: 27926B:Starfield.esm
+  Count: 1
+Model:
+  LightLayer: 1

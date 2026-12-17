@@ -1,0 +1,14 @@
+FormKey: 000AC4:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 5796511
+  ResponseText:
+    TargetLanguage: English
+    Value: How come you're not keeping it?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

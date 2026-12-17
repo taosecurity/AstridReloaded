@@ -1,0 +1,17 @@
+FormKey: 000BDE:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BDF:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 6502613
+  EmotionOut: 0.16666667
+  ResponseText:
+    TargetLanguage: English
+    Value: You blind or what?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

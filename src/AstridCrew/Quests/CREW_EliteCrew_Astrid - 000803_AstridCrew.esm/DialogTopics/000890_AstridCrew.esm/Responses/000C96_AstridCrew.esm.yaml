@@ -1,0 +1,17 @@
+FormKey: 000C96:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12394584
+  EmotionOut: 5.6333337
+  ResponseText:
+    TargetLanguage: English
+    Value: Remind me why we're here?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,20 @@
+FormKey: 000CB8:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15616624
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: If only I had an appreciation for creatures that can't hold a proper conversation.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

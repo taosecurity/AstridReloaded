@@ -1,0 +1,16 @@
+FormKey: 000BBA:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6619088
+  ResponseText:
+    TargetLanguage: English
+    Value: We have a weapon down!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

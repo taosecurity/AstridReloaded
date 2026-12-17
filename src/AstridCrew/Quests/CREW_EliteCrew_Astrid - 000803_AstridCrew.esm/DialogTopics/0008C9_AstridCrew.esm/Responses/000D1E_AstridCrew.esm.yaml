@@ -1,0 +1,18 @@
+FormKey: 000D1E:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 64
+Responses:
+- Emotion: None
+  WEMFile: 5173443
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Next time save the small-talk.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

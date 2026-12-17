@@ -1,0 +1,18 @@
+FormKey: 000D5B:AstridCrew.esm
+FormVersion: 582
+Flags: {}
+Responses:
+- Emotion: None
+  ResponseText:
+    TargetLanguage: English
+    Value: Actually... the brig's empty.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetGlobalValueConditionData
+    FirstParameter: 000D47:AstridCrew.esm
+StartScenePhase: ''
+SubtitlePriority: Low

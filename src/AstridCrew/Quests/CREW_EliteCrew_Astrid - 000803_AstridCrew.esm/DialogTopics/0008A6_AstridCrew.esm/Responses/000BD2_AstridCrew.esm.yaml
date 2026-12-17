@@ -1,0 +1,17 @@
+FormKey: 000BD2:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BD4:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 11138366
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Cover your ears!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

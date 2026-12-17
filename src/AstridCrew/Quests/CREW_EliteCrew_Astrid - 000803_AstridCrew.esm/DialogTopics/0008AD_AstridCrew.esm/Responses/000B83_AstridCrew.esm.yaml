@@ -1,0 +1,16 @@
+FormKey: 000B83:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11794580
+  ResponseText:
+    TargetLanguage: English
+    Value: Damn, we made that look good.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

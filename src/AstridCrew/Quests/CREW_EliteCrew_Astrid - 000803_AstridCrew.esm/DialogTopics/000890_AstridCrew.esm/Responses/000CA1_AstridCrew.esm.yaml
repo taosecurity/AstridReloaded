@@ -1,0 +1,17 @@
+FormKey: 000CA1:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC4:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7862991
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Careful, in Akila, shadows have eyes, and every dusty step leaves a trace.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

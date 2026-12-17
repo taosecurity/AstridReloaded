@@ -1,0 +1,17 @@
+FormKey: 000C47:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 16287856
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: My gear, my rules.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

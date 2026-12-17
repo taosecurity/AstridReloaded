@@ -1,0 +1,13 @@
+FormKey: 0008B0:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Misc
+Subtype: WaitingForPlayerInput
+SubtypeName: WaitingForPlayerInput
+TopicInfoList:
+- 000B5D:AstridCrew.esm
+- 000B58:AstridCrew.esm
+- 000B59:AstridCrew.esm
+- 000B5A:AstridCrew.esm
+- 000B5B:AstridCrew.esm
+- 000B5C:AstridCrew.esm

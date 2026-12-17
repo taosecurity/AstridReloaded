@@ -1,0 +1,16 @@
+FormKey: 000B9A:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BA2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13347912
+  ResponseText:
+    TargetLanguage: English
+    Value: We need to repair the shield!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

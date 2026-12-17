@@ -1,0 +1,17 @@
+FormKey: 000C61:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C65:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 8989531
+  EmotionOut: 0.06666667
+  ResponseText:
+    TargetLanguage: English
+    Value: I hope you don't think of asking for volunteers next.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

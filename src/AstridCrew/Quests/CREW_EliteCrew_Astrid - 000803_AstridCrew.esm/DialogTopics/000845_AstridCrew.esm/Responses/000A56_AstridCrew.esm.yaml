@@ -1,0 +1,14 @@
+FormKey: 000A56:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13629447
+  ResponseText:
+    TargetLanguage: English
+    Value: Intellectual circles? Are you going to tell me you understand quantum physics now?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

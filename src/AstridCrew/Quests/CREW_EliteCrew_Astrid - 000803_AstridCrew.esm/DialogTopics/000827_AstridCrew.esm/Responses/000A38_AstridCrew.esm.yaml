@@ -1,0 +1,18 @@
+FormKey: 000A38:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 64
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 5948379
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: You better.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

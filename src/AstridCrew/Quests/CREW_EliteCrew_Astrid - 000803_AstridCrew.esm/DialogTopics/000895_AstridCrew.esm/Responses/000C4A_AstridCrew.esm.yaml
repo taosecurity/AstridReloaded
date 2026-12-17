@@ -1,0 +1,17 @@
+FormKey: 000C4A:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 14609857
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: I'll consider it.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

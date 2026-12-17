@@ -1,0 +1,18 @@
+FormKey: 000CC8:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+EditorID: CREW_Astrid_Arrival_Biome_Living
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 768
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: IsTrueForConditionFormConditionData
+    FirstParameter: 2C53A8:Starfield.esm
+  ComparisonValue: 1
+StartScenePhase: ''
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

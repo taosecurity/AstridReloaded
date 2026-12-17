@@ -1,0 +1,17 @@
+FormKey: 000BD9:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BDF:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 12296561
+  EmotionOut: 0.16666667
+  ResponseText:
+    TargetLanguage: English
+    Value: I'm over here!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,16 @@
+FormKey: 000BA0:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BAD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 10251989
+  ResponseText:
+    TargetLanguage: English
+    Value: Get that shield fixed NOW!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

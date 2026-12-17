@@ -1,0 +1,16 @@
+FormKey: 000BB0:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BB8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 16648368
+  ResponseText:
+    TargetLanguage: English
+    Value: Their weapon's back online!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

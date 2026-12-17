@@ -1,0 +1,11 @@
+FormKey: 000A1E:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 770
+StartScenePhase: ''
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

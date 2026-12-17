@@ -1,0 +1,14 @@
+FormKey: 000B18:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13454176
+  ResponseText:
+    TargetLanguage: English
+    Value: How do you plan for a clean exit?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

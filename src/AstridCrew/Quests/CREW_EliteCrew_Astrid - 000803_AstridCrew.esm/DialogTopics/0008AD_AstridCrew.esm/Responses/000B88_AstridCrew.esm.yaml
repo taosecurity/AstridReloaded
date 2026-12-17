@@ -1,0 +1,16 @@
+FormKey: 000B88:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9172437
+  ResponseText:
+    TargetLanguage: English
+    Value: They should've known, we always prevail.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

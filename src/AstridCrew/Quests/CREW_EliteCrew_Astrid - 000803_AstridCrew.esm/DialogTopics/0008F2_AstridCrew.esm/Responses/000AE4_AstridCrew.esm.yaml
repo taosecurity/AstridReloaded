@@ -1,0 +1,17 @@
+FormKey: 000AE4:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AE8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9783636
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Hold my excitement.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C6D:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12775141
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Ground hazards, just what I needed to complete my day.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

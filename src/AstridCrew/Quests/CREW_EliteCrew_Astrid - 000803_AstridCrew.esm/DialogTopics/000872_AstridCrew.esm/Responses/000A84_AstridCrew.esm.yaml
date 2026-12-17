@@ -1,0 +1,19 @@
+FormKey: 000A84:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000A85:AstridCrew.esm
+Responses:
+- Emotion: 0FA84E:Starfield.esm
+  WEMFile: 14697186
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Ever thought about becoming a journalist?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

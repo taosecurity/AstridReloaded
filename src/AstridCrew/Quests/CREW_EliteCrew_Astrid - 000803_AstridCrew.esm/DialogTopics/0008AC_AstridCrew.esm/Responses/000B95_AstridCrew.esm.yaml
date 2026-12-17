@@ -1,0 +1,16 @@
+FormKey: 000B95:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B97:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4860200
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's make them pay!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

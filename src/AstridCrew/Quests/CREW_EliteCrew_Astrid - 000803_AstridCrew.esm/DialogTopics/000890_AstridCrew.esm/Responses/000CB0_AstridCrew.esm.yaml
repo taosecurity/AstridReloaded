@@ -1,0 +1,17 @@
+FormKey: 000CB0:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC6:AstridCrew.esm
+Responses:
+- Emotion: 0FA84E:Starfield.esm
+  WEMFile: 15946608
+  EmotionOut: 10.000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Because what I truly needed was more time to contemplate the mysteries of the universe... with you.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

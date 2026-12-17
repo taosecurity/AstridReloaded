@@ -1,0 +1,19 @@
+FormKey: 000AA3:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AA5:AstridCrew.esm
+Responses:
+- Emotion: 0C8671:Starfield.esm
+  WEMFile: 4817305
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.7
+  ResponseText:
+    TargetLanguage: English
+    Value: I trust there's reason we are here, or are we just testing the limits of our thermal gear?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

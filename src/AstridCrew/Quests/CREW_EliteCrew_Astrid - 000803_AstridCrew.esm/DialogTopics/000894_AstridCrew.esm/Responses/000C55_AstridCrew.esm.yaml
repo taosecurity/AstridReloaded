@@ -1,0 +1,17 @@
+FormKey: 000C55:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C5A:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6492318
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: I'll walk it off.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

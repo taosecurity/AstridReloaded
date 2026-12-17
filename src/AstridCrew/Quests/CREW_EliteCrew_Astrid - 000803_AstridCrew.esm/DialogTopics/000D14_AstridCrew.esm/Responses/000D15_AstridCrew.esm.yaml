@@ -1,0 +1,28 @@
+FormKey: 000D15:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  ResponseText:
+    TargetLanguage: English
+    Value: Anything find its way into your hands?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetValueConditionData
+    RunOnType: QuestAlias
+    Unknown3: 0
+    FirstParameter: 3371F0:Starfield.esm
+- MutagenObjectType: ConditionGlobal
+  CompareOperator: LessThanOrEqualTo
+  Data:
+    MutagenObjectType: GetValueConditionData
+    RunOnType: QuestAlias
+    Unknown3: 0
+    FirstParameter: 17AD91:Starfield.esm
+  ComparisonValue: 000039:Starfield.esm
+StartScenePhase: ''
+SubtitlePriority: Low

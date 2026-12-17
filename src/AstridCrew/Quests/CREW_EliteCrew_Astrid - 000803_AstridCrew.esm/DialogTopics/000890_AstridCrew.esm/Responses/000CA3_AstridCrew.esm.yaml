@@ -1,0 +1,17 @@
+FormKey: 000CA3:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC4:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6041608
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Akila, huh? The bounties on my aliases here could fund a small fleet.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

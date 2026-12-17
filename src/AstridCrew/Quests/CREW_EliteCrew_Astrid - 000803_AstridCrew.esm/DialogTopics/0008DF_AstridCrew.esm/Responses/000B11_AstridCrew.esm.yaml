@@ -1,0 +1,14 @@
+FormKey: 000B11:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 9275469
+  ResponseText:
+    TargetLanguage: English
+    Value: Do you often bite the hand that feeds you? Asking for a friend.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

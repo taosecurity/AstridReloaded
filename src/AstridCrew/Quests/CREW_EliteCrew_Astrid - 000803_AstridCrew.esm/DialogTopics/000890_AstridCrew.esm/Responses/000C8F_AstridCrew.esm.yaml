@@ -1,0 +1,17 @@
+FormKey: 000C8F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 10130154
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Every step here is a gamble, and every shadow a potential trap.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

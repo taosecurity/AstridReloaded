@@ -1,0 +1,17 @@
+FormKey: 000C88:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 3798075
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Back in Neon, huh? Keep your eyes open.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,20 @@
+FormKey: 000D02:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CFE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7224664
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.933334
+  ResponseText:
+    TargetLanguage: English
+    Value: The rich come here for luxury, and leave with a one-way ticket to the afterlife.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

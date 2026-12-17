@@ -1,0 +1,8 @@
+FormKey: 000884:AstridCrew.esm
+EditorID: CREW_EliteCrew_Astrid_Branch
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Player
+Flags:
+- TopLevel
+StartingTopic: 000890:AstridCrew.esm

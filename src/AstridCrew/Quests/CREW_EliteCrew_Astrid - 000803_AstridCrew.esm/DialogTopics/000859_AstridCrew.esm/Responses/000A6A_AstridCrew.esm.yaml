@@ -1,0 +1,22 @@
+FormKey: 000A6A:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FDC77:Starfield.esm
+  WEMFile: 7016178
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.866667
+  ResponseText:
+    TargetLanguage: English
+    Value: There's a certain pleasure in pulling people's strings, exploiting their vulnerabilities, watching them unravel before me.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 500
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

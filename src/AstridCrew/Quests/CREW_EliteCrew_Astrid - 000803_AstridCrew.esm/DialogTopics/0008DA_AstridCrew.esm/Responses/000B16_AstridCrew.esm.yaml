@@ -1,0 +1,14 @@
+FormKey: 000B16:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 15640473
+  ResponseText:
+    TargetLanguage: English
+    Value: Is there anything that's off-limits for you, a line you won't cross?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

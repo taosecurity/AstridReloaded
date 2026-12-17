@@ -1,0 +1,17 @@
+FormKey: 000C68:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 16664950
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Are we on a hazard scavenger hunt? Found another one!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

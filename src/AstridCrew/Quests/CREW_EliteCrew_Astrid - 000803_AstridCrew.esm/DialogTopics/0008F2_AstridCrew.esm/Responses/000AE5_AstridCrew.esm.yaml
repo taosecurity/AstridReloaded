@@ -1,0 +1,17 @@
+FormKey: 000AE5:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AE8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 3802494
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Joyful solitude.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

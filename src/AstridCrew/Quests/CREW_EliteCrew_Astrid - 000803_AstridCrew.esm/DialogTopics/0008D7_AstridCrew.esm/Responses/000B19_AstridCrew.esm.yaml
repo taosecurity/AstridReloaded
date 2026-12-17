@@ -1,0 +1,20 @@
+FormKey: 000B19:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 752598
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.3333335
+  ResponseText:
+    TargetLanguage: English
+    Value: You leave no dots, no patterns leading back to you. Make each hit look like a stroke of misfortune.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000887:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTION PHASE
+SubtitlePriority: Low

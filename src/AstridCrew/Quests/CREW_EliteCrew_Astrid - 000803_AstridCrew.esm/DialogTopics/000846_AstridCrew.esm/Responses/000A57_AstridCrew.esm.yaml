@@ -1,0 +1,14 @@
+FormKey: 000A57:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 6025973
+  ResponseText:
+    TargetLanguage: English
+    Value: I'd like to ask you more about your methods, and don't say trade secret.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

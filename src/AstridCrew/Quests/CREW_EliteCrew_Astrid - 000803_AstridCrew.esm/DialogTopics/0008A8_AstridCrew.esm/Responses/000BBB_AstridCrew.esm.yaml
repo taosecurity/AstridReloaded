@@ -1,0 +1,16 @@
+FormKey: 000BBB:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11778532
+  ResponseText:
+    TargetLanguage: English
+    Value: They destroyed one of our weapons!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

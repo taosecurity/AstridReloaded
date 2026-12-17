@@ -1,0 +1,14 @@
+FormKey: 000AEF:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 1600797
+  ResponseText:
+    TargetLanguage: English
+    Value: I need you to go somewhere.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

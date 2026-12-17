@@ -1,0 +1,7 @@
+FormKey: 000CCC:AstridCrew.esm
+EditorID: NPCFAstrid
+FormVersion: 555
+Flags:
+- Female
+AnimationFaceArchetype: 0FA851:Starfield.esm
+PNAM: 0x00

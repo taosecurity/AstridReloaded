@@ -1,0 +1,22 @@
+FormKey: 000A5F:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 13618423
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.766667
+  ResponseText:
+    TargetLanguage: English
+    Value: Observation is only the first step, at some point you have to jump in, and show them exactly what they didn't know they were searching for.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 300
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C8E:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1614545
+  EmotionOut: 5.4333334
+  ResponseText:
+    TargetLanguage: English
+    Value: My hometown, yet now I'm a stranger.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

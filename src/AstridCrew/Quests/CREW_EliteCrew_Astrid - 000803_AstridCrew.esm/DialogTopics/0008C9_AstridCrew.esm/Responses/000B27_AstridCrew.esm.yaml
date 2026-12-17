@@ -1,0 +1,49 @@
+FormKey: 000B27:AstridCrew.esm
+FormVersion: 555
+VirtualMachineAdapter:
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    Script:
+      Name: Fragments:TopicInfos:TIF_CREW_EliteCrew_Astrid_020008C9
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: Fragments:TopicInfos:TIF_CREW_EliteCrew_Astrid_020008C9
+      FragmentName: Fragment_End
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 11425115
+  EmotionOut: 5.6000004
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.5666667
+  ResponseText:
+    TargetLanguage: English
+    Value: Well, the world is a complicated place. No reason a couple of not-so-good people can't come to a mutually beneficial agreement.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 700
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: HasPerkConditionData
+    RunOnType: Reference
+    Reference: 000014:Starfield.esm
+    FirstParameter: 227FE0:Starfield.esm
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThanOrEqualTo
+  Data:
+    MutagenObjectType: GetItemCountConditionData
+    RunOnType: Reference
+    Reference: 000014:Starfield.esm
+    FirstParameter: 00000F:Starfield.esm
+  ComparisonValue: 18000
+StartScene: 00088A:AstridCrew.esm
+INTV: 0x08000000
+StartScenePhase: HIRED PHASE
+SubtitlePriority: Low

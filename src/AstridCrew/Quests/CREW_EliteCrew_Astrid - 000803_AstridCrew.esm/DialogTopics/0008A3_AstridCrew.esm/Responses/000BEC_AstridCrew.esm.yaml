@@ -1,0 +1,17 @@
+FormKey: 000BEC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BF1:AstridCrew.esm
+Responses:
+- Emotion: 100286:Starfield.esm
+  WEMFile: 8890695
+  EmotionOut: 2.6666667
+  ResponseText:
+    TargetLanguage: English
+    Value: One more, with passion this time!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

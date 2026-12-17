@@ -1,0 +1,14 @@
+FormKey: 000B09:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 4395621
+  ResponseText:
+    TargetLanguage: English
+    Value: I don't really care myself. As long as the other person can no longer bother me.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

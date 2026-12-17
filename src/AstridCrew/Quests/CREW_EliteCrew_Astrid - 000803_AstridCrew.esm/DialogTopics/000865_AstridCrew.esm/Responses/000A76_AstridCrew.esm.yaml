@@ -1,0 +1,14 @@
+FormKey: 000A76:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 14985074
+  ResponseText:
+    TargetLanguage: English
+    Value: So you'll declare yourself Ryujin's enemy number one?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

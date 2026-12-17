@@ -1,0 +1,17 @@
+FormKey: 000C07:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C10:AstridCrew.esm
+Responses:
+- Emotion: 0FA84A:Starfield.esm
+  WEMFile: 7239504
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Easy prey.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

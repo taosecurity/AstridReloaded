@@ -1,0 +1,17 @@
+FormKey: 000C5B:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C65:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6077300
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: I've seen better tricks at a child's birthday party.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

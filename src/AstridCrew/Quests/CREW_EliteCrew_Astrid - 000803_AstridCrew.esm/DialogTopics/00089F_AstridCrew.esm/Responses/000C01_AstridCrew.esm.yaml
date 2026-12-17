@@ -1,0 +1,17 @@
+FormKey: 000C01:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C05:AstridCrew.esm
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 7278701
+  EmotionOut: 1.8000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Stay vigilant, we're not alone.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,13 @@
+FormKey: 000898:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Detection
+Subtype: AlertToNormal
+SubtypeName: AlertToNormal
+TopicInfoList:
+- 000C39:AstridCrew.esm
+- 000C34:AstridCrew.esm
+- 000C35:AstridCrew.esm
+- 000C36:AstridCrew.esm
+- 000C37:AstridCrew.esm
+- 000C38:AstridCrew.esm

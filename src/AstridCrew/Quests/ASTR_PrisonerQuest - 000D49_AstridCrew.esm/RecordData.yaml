@@ -1,0 +1,38 @@
+FormKey: 000D49:AstridCrew.esm
+EditorID: ASTR_PrisonerQuest
+FormVersion: 582
+Version2: 3
+VirtualMachineAdapter:
+  Scripts:
+  - Name: AstridPrisonerScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ASTR_BrigCount
+      Object: 000D47:AstridCrew.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ASTR_BrigPay
+      Object: 000D48:AstridCrew.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ASTR_UBInstalled
+      Object: 000D46:AstridCrew.esm
+  Script:
+    Name: ''
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 70
+  Unused: 0x000000
+QuestType: 0475F8:Starfield.esm
+TextDisplayGlobals:
+- 000D47:AstridCrew.esm
+- 000D48:AstridCrew.esm
+UnusedConditions: []
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  Name: Astrid
+  Flags:
+  - AllowReserved
+  ALFG: 0
+  ForcedReference: 000CFB:AstridCrew.esm
+  VoiceTypes: Null

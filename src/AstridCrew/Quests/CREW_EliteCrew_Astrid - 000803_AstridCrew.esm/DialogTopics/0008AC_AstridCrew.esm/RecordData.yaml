@@ -1,0 +1,18 @@
+FormKey: 0008AC:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Combat
+Subtype: ShipEnterCombat
+SubtypeName: ShipEnterCombat
+TopicInfoList:
+- 000B97:AstridCrew.esm
+- 000B8D:AstridCrew.esm
+- 000B8E:AstridCrew.esm
+- 000B8F:AstridCrew.esm
+- 000B90:AstridCrew.esm
+- 000B91:AstridCrew.esm
+- 000B92:AstridCrew.esm
+- 000B93:AstridCrew.esm
+- 000B94:AstridCrew.esm
+- 000B95:AstridCrew.esm
+- 000B96:AstridCrew.esm

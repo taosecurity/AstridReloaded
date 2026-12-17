@@ -1,0 +1,17 @@
+FormKey: 000B03:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 114CC3:Starfield.esm
+  WEMFile: 45532
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.166667
+  ResponseText:
+    TargetLanguage: English
+    Value: Disrupt, dismantle, destroy. Ryujin won't stop chasing me until either I'm dead or they're no longer a threat.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

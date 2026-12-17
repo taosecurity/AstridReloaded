@@ -1,0 +1,17 @@
+FormKey: 000C97:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11235631
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: My talents might be better appreciated in places with more people and fewer rocks.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

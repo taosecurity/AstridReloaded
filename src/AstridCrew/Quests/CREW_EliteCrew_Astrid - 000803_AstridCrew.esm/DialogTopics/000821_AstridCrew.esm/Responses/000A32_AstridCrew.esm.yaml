@@ -1,0 +1,20 @@
+FormKey: 000A32:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 16330409
+  ResponseText:
+    TargetLanguage: English
+    Value: I think I deserve to know your real name now.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 820
+StartScenePhase: ''
+SubtitlePriority: Low

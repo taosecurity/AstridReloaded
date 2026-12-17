@@ -1,0 +1,16 @@
+FormKey: 000B9F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BAD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 16221700
+  ResponseText:
+    TargetLanguage: English
+    Value: Our shield's at zero percent!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000B00:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B01:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 833118
+  EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Moving, reluctantly.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

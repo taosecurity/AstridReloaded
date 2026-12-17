@@ -1,0 +1,17 @@
+FormKey: 000C81:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15450779
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: A city blissfully unaware of the shadows I bring.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

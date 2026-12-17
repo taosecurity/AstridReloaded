@@ -1,0 +1,17 @@
+FormKey: 000CB1:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC6:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1441422
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Do you enjoy the sound of your own footsteps echoing on desolate planets? Because I don't.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

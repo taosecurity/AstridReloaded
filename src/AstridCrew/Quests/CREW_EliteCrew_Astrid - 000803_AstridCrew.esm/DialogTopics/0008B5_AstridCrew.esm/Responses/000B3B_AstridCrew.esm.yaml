@@ -1,0 +1,14 @@
+FormKey: 000B3B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 8665715
+  ResponseText:
+    TargetLanguage: English
+    Value: Well, aren't you a breath of fresh air...
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

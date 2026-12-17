@@ -1,0 +1,26 @@
+FormKey: 000A31:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 10593890
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Ultimately, our partnership was the correct strategic move in this dangerous game we are both playing. That's all that matters now.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    FirstParameter: 000803:AstridCrew.esm
+    SecondParameter: 11
+  ComparisonValue: 1
+StartScene: 00086D:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTIONPHASE
+SubtitlePriority: Low

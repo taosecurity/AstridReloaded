@@ -1,0 +1,20 @@
+FormKey: 000D01:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CFE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6176088
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.933334
+  ResponseText:
+    TargetLanguage: English
+    Value: Are you here to see the sunrise, careful, for many it has been their last.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

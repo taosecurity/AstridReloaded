@@ -1,0 +1,21 @@
+FormKey: 000B2C:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FDC77:Starfield.esm
+  WEMFile: 5082915
+  EmotionOut: 0.13333334
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.033334
+  ResponseText:
+    TargetLanguage: English
+    Value: Oh, this is going to be so easy, just like all the rest of them.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+SetParentQuestStage:
+  OnBegin: -1
+  OnEnd: 14
+StartScenePhase: QUESTION PHASE 2
+SubtitlePriority: Low

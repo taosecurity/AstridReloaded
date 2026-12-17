@@ -1,0 +1,17 @@
+FormKey: 000C6F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4253723
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: If you die here, I'm taking the ship.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

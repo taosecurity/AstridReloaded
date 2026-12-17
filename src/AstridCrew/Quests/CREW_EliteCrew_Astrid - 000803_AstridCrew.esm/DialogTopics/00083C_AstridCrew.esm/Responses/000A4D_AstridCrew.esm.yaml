@@ -1,0 +1,14 @@
+FormKey: 000A4D:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 15046881
+  ResponseText:
+    TargetLanguage: English
+    Value: Important things? Like what? Assassinations, perhaps?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000C73:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C7B:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13738849
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Is this a haul for the ship or an interstellar yard sale?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

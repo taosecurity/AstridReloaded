@@ -1,0 +1,16 @@
+FormKey: 000B84:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6142284
+  ResponseText:
+    TargetLanguage: English
+    Value: Did anyone break a sweat?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

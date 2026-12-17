@@ -1,0 +1,17 @@
+FormKey: 000C91:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9599232
+  EmotionOut: 5.6333337
+  ResponseText:
+    TargetLanguage: English
+    Value: 'Cydonia, Mars. Excitement level: zero.'
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

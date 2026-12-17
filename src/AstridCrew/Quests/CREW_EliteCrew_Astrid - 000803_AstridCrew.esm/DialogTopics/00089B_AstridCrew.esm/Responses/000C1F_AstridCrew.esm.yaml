@@ -1,0 +1,17 @@
+FormKey: 000C1F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C22:AstridCrew.esm
+Responses:
+- Emotion: 0FDC77:Starfield.esm
+  WEMFile: 13008886
+  EmotionOut: 9.066668
+  ResponseText:
+    TargetLanguage: English
+    Value: You thought you could hide?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

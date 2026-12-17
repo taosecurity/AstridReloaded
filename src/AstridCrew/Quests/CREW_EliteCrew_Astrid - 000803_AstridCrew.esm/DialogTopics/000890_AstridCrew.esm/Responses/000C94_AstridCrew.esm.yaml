@@ -1,0 +1,17 @@
+FormKey: 000C94:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1089121
+  EmotionOut: 4.266667
+  ResponseText:
+    TargetLanguage: English
+    Value: Cydonia's not exactly a thriving market for my particular set of skills.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

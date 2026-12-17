@@ -1,0 +1,17 @@
+FormKey: 000C78:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C7B:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6270889
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: The universe called. It wants its stuff back.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

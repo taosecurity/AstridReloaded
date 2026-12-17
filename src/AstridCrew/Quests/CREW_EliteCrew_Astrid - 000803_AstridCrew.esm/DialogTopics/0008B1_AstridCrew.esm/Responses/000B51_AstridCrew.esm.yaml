@@ -1,0 +1,17 @@
+FormKey: 000B51:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B3F:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6710280
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: I'm feeling rather aggravated.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

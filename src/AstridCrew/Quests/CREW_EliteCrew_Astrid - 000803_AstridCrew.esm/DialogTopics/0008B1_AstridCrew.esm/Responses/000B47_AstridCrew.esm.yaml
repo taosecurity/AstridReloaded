@@ -1,0 +1,17 @@
+FormKey: 000B47:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B3F:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 10726412
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Not in a million years.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

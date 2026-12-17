@@ -1,0 +1,19 @@
+FormKey: 000A45:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 10981274
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Wouldn't want little Captain Jr. getting caught up in our thrilling escapades, now would we?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000889:AstridCrew.esm
+INTV: 0x04000000
+StartScenePhase: QUESTION PHASE
+SubtitlePriority: Low

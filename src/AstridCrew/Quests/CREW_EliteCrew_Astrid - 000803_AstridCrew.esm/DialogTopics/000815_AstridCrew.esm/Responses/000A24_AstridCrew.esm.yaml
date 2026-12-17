@@ -1,0 +1,19 @@
+FormKey: 000A24:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 12850067
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 3.233334
+  ResponseText:
+    TargetLanguage: English
+    Value: Now you know, why you were met with so little resistance when you offered me your ship.
+  ScriptNotes: 'If the player runs through the scene asking Astrid a second time, this line ends the scene. '
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086F:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: TOPLEVELNEST
+SubtitlePriority: Low

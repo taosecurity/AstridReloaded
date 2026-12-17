@@ -1,0 +1,22 @@
+FormKey: 000B68:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+EditorID: CREW_Astrid_Goodbyes
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 768
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: IsTrueForConditionFormConditionData
+    FirstParameter: 184822:Starfield.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsAliasRefConditionData
+  ComparisonValue: 1
+StartScenePhase: ''
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

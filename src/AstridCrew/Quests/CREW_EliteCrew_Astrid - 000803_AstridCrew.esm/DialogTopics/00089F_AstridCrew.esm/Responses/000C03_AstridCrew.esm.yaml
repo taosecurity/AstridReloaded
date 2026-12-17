@@ -1,0 +1,17 @@
+FormKey: 000C03:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C05:AstridCrew.esm
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 8716553
+  EmotionOut: 1.7666668
+  ResponseText:
+    TargetLanguage: English
+    Value: Excitement, then silence. Lovely.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

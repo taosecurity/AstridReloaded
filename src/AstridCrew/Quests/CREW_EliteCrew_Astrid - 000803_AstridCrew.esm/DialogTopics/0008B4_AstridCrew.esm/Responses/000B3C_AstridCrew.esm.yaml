@@ -1,0 +1,18 @@
+FormKey: 000B3C:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 6195181
+  EmotionOut: 0.13333334
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 9.3
+  ResponseText:
+    TargetLanguage: English
+    Value: I'm not here to make new friends. I came here for a drink, and it looks like I'm stuck with your company instead.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

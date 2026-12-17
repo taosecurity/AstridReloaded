@@ -1,0 +1,14 @@
+FormKey: 000A34:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 7351362
+  ResponseText:
+    TargetLanguage: English
+    Value: I saw someone who knows how to handle herself in a tough spot. Someone with a sharp mind and a certain... tenacity.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

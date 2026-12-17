@@ -1,0 +1,16 @@
+FormKey: 000BCD:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BCE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7147952
+  ResponseText:
+    TargetLanguage: English
+    Value: Hit one of their weapons!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

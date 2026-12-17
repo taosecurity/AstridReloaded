@@ -1,0 +1,19 @@
+FormKey: 000A4B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 6702153
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's say they didn't send a thank-you card. Turns out, going after the Ryujin family jewels gets you more attention than you'd think.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 000889:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTION PHASE1
+SubtitlePriority: Low

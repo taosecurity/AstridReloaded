@@ -1,0 +1,14 @@
+FormKey: 000B1C:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 9450429
+  ResponseText:
+    TargetLanguage: English
+    Value: Yeah, I also prefer the silent and discreet method. Poisons, right?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,19 @@
+FormKey: 000AA4:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AA5:AstridCrew.esm
+Responses:
+- Emotion: 0C8671:Starfield.esm
+  WEMFile: 9708078
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 3.233334
+  ResponseText:
+    TargetLanguage: English
+    Value: Icy adventure? Thanks, Captain...
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

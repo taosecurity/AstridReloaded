@@ -1,0 +1,20 @@
+FormKey: 000CA0:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC4:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 257878
+  EmotionOut: 10.000001
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 7.666667
+  ResponseText:
+    TargetLanguage: English
+    Value: I swear, these dust storms are more persistent than my bounty hunters.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

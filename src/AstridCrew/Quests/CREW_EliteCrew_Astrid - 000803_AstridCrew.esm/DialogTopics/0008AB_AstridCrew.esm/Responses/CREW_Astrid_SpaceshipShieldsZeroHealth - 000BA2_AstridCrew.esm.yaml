@@ -1,0 +1,12 @@
+FormKey: 000BA2:AstridCrew.esm
+MajorRecordFlagsRaw: 64
+EditorID: CREW_Astrid_SpaceshipShieldsZeroHealth
+FormVersion: 555
+StarfieldMajorRecordFlags:
+- 0x40
+Flags:
+  Flags: 768
+StartScenePhase: ''
+SubtitlePriority: 0
+MajorFlags:
+- InfoGroup

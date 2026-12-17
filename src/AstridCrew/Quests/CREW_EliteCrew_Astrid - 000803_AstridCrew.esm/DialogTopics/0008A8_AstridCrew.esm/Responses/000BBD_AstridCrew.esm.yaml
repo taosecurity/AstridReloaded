@@ -1,0 +1,16 @@
+FormKey: 000BBD:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1518917
+  ResponseText:
+    TargetLanguage: English
+    Value: Weapon offline!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

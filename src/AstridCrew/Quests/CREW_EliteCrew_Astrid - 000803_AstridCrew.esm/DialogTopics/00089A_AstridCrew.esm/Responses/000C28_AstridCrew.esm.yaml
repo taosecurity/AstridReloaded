@@ -1,0 +1,16 @@
+FormKey: 000C28:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C2D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4022267
+  ResponseText:
+    TargetLanguage: English
+    Value: Another triumph, unsurprising.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

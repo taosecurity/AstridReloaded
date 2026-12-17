@@ -1,0 +1,17 @@
+FormKey: 000AE2:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AE8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6009563
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Boredom at its finest.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

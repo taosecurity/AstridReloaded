@@ -1,0 +1,17 @@
+FormKey: 000CBA:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13295206
+  EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's hope the local inhabitants understand the concept of personal space.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

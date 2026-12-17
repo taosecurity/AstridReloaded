@@ -1,0 +1,17 @@
+FormKey: 000C4F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C54:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7298092
+  EmotionOut: 5.6333337
+  ResponseText:
+    TargetLanguage: English
+    Value: Give, but don't touch what's mine.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

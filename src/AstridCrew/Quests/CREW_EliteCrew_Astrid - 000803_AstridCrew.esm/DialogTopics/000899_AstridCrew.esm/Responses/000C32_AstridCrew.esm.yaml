@@ -1,0 +1,17 @@
+FormKey: 000C32:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C33:AstridCrew.esm
+Responses:
+- Emotion: 0C866C:Starfield.esm
+  WEMFile: 1239724
+  EmotionOut: 1.8666668
+  ResponseText:
+    TargetLanguage: English
+    Value: Yes, flee you cowards.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

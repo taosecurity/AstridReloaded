@@ -1,0 +1,16 @@
+FormKey: 000C24:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C2D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11296289
+  ResponseText:
+    TargetLanguage: English
+    Value: They never stood a chance.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,16 @@
+FormKey: 000BA1:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BAD:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11770064
+  ResponseText:
+    TargetLanguage: English
+    Value: Hey, shield's down!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000B36:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 1519487
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.8000001
+  ResponseText:
+    TargetLanguage: English
+    Value: Skills that interest you, huh? You obviously know more than you let on.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

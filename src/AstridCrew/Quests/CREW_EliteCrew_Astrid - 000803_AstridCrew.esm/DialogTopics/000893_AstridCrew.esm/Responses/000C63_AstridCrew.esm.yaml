@@ -1,0 +1,17 @@
+FormKey: 000C63:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C65:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 2664580
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Careful now, you don't want to impress your enemies too much.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

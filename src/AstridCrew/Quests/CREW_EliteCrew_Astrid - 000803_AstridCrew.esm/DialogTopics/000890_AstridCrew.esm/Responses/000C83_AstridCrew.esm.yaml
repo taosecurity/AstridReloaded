@@ -1,0 +1,17 @@
+FormKey: 000C83:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC1:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 944311
+  EmotionOut: 5.4333334
+  ResponseText:
+    TargetLanguage: English
+    Value: "Imagine the headlines: 'President Vanishes, Chief of Security Outsmarted.'"
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

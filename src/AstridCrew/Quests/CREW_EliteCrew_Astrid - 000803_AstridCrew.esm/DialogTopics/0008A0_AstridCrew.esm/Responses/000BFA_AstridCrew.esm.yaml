@@ -1,0 +1,17 @@
+FormKey: 000BFA:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BFF:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 8332347
+  EmotionOut: 3.8000002
+  ResponseText:
+    TargetLanguage: English
+    Value: Got a death wish?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

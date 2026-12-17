@@ -1,0 +1,17 @@
+FormKey: 000C18:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C1C:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 11505869
+  EmotionOut: 3.5333335
+  ResponseText:
+    TargetLanguage: English
+    Value: They fear the inevitable.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

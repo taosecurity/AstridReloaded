@@ -1,0 +1,16 @@
+FormKey: 000BC7:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BCE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 3964067
+  ResponseText:
+    TargetLanguage: English
+    Value: That weapon's out of commission!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

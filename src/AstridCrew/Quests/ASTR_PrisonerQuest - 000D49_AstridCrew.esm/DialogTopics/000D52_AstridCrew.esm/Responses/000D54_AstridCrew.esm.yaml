@@ -1,0 +1,29 @@
+FormKey: 000D54:AstridCrew.esm
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: AstridPrisonerInfoScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ASTR_PrisonerQuest
+      Object: 000D49:AstridCrew.esm
+    - MutagenObjectType: ScriptIntProperty
+      Name: Step
+      Data: 2
+Flags:
+  Flags: 2
+DialogGroup: 000D53:AstridCrew.esm
+Responses:
+- Emotion: 0C8670:Starfield.esm
+  WEMFile: 4783193
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Cut the crap and take the money.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,29 @@
+# Build and check output
+.build/
+build/
+dist/
+release/
+creations-out/
+*.log
+
+# Game files and built plugins, archives, and scripts
+*.esm
+# Spriggit names record folders "<EditorID> - <FormID>_<plugin>.esm"; keep those
+!*.esm/
+*.esp
+*.esl
+*.ba2
+*.pex
+
+# Downloads and release packages
+*.zip
+*.7z
+*.rar
+
+# Game media (voice, lip sync, meshes, textures)
+*.wem
+*.wav
+*.ffxanim
+*.nif
+*.mesh
+*.dds

@@ -1,0 +1,20 @@
+FormKey: 000D06:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CFE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 11418968
+  EmotionOut: 5.566667
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 6.933334
+  ResponseText:
+    TargetLanguage: English
+    Value: Many of my secrets lie drowned in the depths of this sea.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

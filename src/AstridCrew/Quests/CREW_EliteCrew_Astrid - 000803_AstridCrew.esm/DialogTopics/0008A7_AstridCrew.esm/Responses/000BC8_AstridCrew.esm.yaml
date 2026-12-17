@@ -1,0 +1,16 @@
+FormKey: 000BC8:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BCE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1502995
+  ResponseText:
+    TargetLanguage: English
+    Value: Their weapon's been disabled!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

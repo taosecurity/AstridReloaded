@@ -1,0 +1,14 @@
+FormKey: 000A43:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 552416
+  ResponseText:
+    TargetLanguage: English
+    Value: So our little partnership has worked out nicely so far. I chose well when I chose you.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

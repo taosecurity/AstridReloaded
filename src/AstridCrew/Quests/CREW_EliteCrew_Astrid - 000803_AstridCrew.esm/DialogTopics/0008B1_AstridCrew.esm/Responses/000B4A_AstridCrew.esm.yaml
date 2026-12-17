@@ -1,0 +1,15 @@
+FormKey: 000B4A:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 14085901
+  EmotionOut: 0.13333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Don't bother. I've got it.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

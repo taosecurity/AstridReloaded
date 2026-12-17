@@ -1,0 +1,17 @@
+FormKey: 000C86:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC2:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9107707
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: My old hunting grounds, but now I'm the prey.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

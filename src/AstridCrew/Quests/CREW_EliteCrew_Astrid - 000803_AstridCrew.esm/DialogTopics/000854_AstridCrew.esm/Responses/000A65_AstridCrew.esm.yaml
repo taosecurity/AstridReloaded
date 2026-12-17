@@ -1,0 +1,17 @@
+FormKey: 000A65:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 9815334
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.8
+  ResponseText:
+    TargetLanguage: English
+    Value: The eccentricities played to his interests. He craved an intellectual companion, and I became that woman.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

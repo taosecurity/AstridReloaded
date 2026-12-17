@@ -1,0 +1,19 @@
+FormKey: 000D57:AstridCrew.esm
+FormVersion: 582
+Flags: {}
+Responses:
+- Emotion: None
+  ResponseText:
+    TargetLanguage: English
+    Value: Not today.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThan
+  Data:
+    MutagenObjectType: GetGlobalValueConditionData
+    FirstParameter: 000D47:AstridCrew.esm
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000CA6:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC5:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4684134
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Who needs a breathable atmosphere when you can look this ridiculous?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

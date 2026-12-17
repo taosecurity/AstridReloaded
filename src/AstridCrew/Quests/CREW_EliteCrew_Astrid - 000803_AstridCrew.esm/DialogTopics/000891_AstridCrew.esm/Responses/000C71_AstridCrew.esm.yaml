@@ -1,0 +1,17 @@
+FormKey: 000C71:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C7B:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 4665764
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Are you planning on opening a space thrift store or something?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

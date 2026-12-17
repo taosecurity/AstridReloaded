@@ -1,0 +1,8 @@
+FormKey: 000D0F:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+SharedDialog: 000B41:AstridCrew.esm
+DialogGroup: 000B01:AstridCrew.esm
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,14 @@
+FormKey: 000A5B:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 11922021
+  ResponseText:
+    TargetLanguage: English
+    Value: Just don't end up looking like a different person every time I need you with me.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

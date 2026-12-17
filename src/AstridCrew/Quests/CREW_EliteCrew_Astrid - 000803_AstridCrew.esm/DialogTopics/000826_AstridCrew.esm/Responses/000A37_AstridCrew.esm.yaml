@@ -1,0 +1,14 @@
+FormKey: 000A37:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 823473
+  ResponseText:
+    TargetLanguage: English
+    Value: Sorry, I'll leave you be.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

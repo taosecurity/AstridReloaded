@@ -1,0 +1,9 @@
+FormKey: 00085C:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000A6D:AstridCrew.esm
+- 000A7E:AstridCrew.esm

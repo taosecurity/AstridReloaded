@@ -1,0 +1,17 @@
+FormKey: 000C41:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C45:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 345634
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: My time to shine.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

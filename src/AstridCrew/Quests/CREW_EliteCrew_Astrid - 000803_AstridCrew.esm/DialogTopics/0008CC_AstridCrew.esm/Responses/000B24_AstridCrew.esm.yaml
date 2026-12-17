@@ -1,0 +1,14 @@
+FormKey: 000B24:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13834885
+  ResponseText:
+    TargetLanguage: English
+    Value: A trap before I know how useful your skills might be to me? Not my style. Tell me, what is your area of expertise?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

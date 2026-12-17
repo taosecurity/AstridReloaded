@@ -1,0 +1,16 @@
+FormKey: 000AA7:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AB0:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1878266
+  ResponseText:
+    TargetLanguage: English
+    Value: Their fate, my handiwork.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

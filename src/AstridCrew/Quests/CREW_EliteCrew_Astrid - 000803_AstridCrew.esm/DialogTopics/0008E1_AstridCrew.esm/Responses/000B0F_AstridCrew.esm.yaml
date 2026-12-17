@@ -1,0 +1,14 @@
+FormKey: 000B0F:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: None
+  WEMFile: 13596646
+  ResponseText:
+    TargetLanguage: English
+    Value: I'm more of a go big or go home kind of person. I want everyone to know it was me.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,13 @@
+FormKey: 0008A0:AstridCrew.esm
+FormVersion: 555
+Quest: 000803:AstridCrew.esm
+Category: Combat
+Subtype: AvoidThreat
+SubtypeName: AvoidThreat
+TopicInfoList:
+- 000BFF:AstridCrew.esm
+- 000BFA:AstridCrew.esm
+- 000BFB:AstridCrew.esm
+- 000BFC:AstridCrew.esm
+- 000BFD:AstridCrew.esm
+- 000BFE:AstridCrew.esm

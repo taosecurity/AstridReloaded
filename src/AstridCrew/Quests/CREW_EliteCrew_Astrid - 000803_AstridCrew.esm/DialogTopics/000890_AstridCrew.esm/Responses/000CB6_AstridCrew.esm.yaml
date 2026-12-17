@@ -1,0 +1,17 @@
+FormKey: 000CB6:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000CC6:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 3534189
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Great, another ghost town in space.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,17 @@
+FormKey: 000AEC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AEE:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 7455127
+  EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Let's hear it.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

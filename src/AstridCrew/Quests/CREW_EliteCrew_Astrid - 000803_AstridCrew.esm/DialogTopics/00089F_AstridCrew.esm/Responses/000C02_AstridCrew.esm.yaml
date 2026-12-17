@@ -1,0 +1,17 @@
+FormKey: 000C02:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C05:AstridCrew.esm
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 7977491
+  EmotionOut: 1.8000001
+  ResponseText:
+    TargetLanguage: English
+    Value: A ghost, or wishful thinking?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

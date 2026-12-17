@@ -1,0 +1,16 @@
+FormKey: 000B8A:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9461599
+  ResponseText:
+    TargetLanguage: English
+    Value: Cheers to their demise.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

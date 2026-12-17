@@ -1,0 +1,17 @@
+FormKey: 000AE6:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000AE8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 12160628
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Just my luck.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

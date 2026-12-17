@@ -1,0 +1,18 @@
+{
+  "plugin": "AstridCrew.esm",
+  "name": "AstridReloaded",
+  "version": "1.0.0",
+  "scripts": {
+    "source": "scripts",
+    "files": [
+      "AstridCrimeResponseScript",
+      "AstridPrisonerInfoScript",
+      "AstridPrisonerScript",
+      "Fragments/Scenes/SF_CREW_EliteCrew_Astrid_Di_0200088F",
+      "Fragments/TopicInfos/TIF_CREW_EliteCrew_Astrid_020008C9",
+      "Fragments/TopicInfos/TIF_CREW_EliteCrew_Astrid_Favor",
+      "Fragments/TopicInfos/TIF_CREW_EliteCrew_Astrid_Persuade"
+    ]
+  },
+  "builder": { "prebuilt": "release/AstridCrew.esm" }
+}

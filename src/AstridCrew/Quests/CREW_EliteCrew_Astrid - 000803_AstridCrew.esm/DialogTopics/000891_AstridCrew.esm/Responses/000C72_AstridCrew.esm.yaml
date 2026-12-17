@@ -1,0 +1,17 @@
+FormKey: 000C72:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C7B:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 6461951
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Need a hand? Or perhaps a cargo drone?
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

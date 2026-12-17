@@ -1,0 +1,19 @@
+FormKey: 000A5C:AstridCrew.esm
+FormVersion: 555
+Flags: {}
+Responses:
+- Emotion: 114CC3:Starfield.esm
+  WEMFile: 8976439
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 5.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: Bad news then. The day I stop turning heads is the day humanity evolves past the need of necks.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScene: 00086C:AstridCrew.esm
+INTV: 0x02000000
+StartScenePhase: QUESTIONPHASE
+SubtitlePriority: Low

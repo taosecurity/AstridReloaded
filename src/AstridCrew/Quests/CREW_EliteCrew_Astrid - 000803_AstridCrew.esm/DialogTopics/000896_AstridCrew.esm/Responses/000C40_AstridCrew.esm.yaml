@@ -1,0 +1,17 @@
+FormKey: 000C40:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C45:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 8632854
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Your loss.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

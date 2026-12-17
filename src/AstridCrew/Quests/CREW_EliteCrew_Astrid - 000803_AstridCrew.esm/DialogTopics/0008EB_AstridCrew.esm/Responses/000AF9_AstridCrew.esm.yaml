@@ -1,0 +1,17 @@
+FormKey: 000AF9:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B01:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13827289
+  EmotionOut: 5.4333334
+  ResponseText:
+    TargetLanguage: English
+    Value: Lead, I'll follow.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

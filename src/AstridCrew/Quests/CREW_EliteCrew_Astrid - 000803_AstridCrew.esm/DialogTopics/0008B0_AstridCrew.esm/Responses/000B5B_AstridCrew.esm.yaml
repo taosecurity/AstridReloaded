@@ -1,0 +1,19 @@
+FormKey: 000B5B:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B5D:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 15671818
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 0.10000001
+  ResponseText:
+    TargetLanguage: English
+    Value: I see we've entered the realm of telepathic communication. Next time send me a message, so I can prepare.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

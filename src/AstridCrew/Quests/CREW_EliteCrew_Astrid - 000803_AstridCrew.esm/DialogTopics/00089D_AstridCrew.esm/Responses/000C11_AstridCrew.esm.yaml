@@ -1,0 +1,17 @@
+FormKey: 000C11:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C16:AstridCrew.esm
+Responses:
+- Emotion: 0FA854:Starfield.esm
+  WEMFile: 12421746
+  EmotionOut: 6.3333335
+  ResponseText:
+    TargetLanguage: English
+    Value: Something's out there.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

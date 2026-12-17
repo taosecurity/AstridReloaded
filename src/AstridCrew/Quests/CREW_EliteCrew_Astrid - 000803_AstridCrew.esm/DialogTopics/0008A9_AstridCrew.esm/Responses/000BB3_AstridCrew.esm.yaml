@@ -1,0 +1,16 @@
+FormKey: 000BB3:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BB8:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 14020393
+  ResponseText:
+    TargetLanguage: English
+    Value: Enemy weapon's working again!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

@@ -1,0 +1,19 @@
+FormKey: 000A83:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000A85:AstridCrew.esm
+Responses:
+- Emotion: 0D755D:Starfield.esm
+  WEMFile: 11701531
+  TROTs:
+  - VoiceType: 000CCC:AstridCrew.esm
+    EmotionOut: 1.566667
+  ResponseText:
+    TargetLanguage: English
+    Value: You know, some people enjoy keeping a little bit of a mystery.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

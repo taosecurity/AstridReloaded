@@ -1,0 +1,16 @@
+FormKey: 000BBC:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000BC3:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 1843798
+  ResponseText:
+    TargetLanguage: English
+    Value: The weapons need repairs!
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

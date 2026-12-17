@@ -1,0 +1,102 @@
+FormKey: 000888:AstridCrew.esm
+EditorID: CREW_EliteCrew_Astrid_TopLevel_PastWork
+FormVersion: 555
+Flags:
+- Interruptable
+- DisableDialogueCamera
+Phases:
+- Name: ''
+  EditorWidth: 500
+- Name: STARTPHASE
+  EditorWidth: 500
+- Name: QUESTION PHASE
+  StartConditions:
+  - MutagenObjectType: ConditionFloat
+    Data:
+      MutagenObjectType: GetStageDoneConditionData
+      FirstParameter: 000803:AstridCrew.esm
+      SecondParameter: 500
+  EditorWidth: 500
+- Name: ''
+  StartConditions:
+  - MutagenObjectType: ConditionFloat
+    Data:
+      MutagenObjectType: GetStageDoneConditionData
+      FirstParameter: 000803:AstridCrew.esm
+      SecondParameter: 500
+  EditorWidth: 500
+Actors:
+- Flags:
+  - NoCommandState
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - 0x100
+- ID: 4294967294
+  Flags:
+  - NoCommandState
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - 0x100
+Actions:
+- MutagenObjectType: DialogueSceneAction
+  Name: ''
+  AliasID: -2
+  Index: 1
+  Flags: []
+  Topic: 0008E6:AstridCrew.esm
+  LoopingMax: 10
+  LoopingMin: 1
+- MutagenObjectType: DialogueSceneAction
+  Name: ''
+  AliasID: 0
+  Index: 2
+  Flags: []
+  StartPhase: 1
+  EndPhase: 1
+  Topic: 0008E7:AstridCrew.esm
+  LoopingMax: 10
+  LoopingMin: 1
+- MutagenObjectType: PlayerDialogueSceneAction
+  Name: ''
+  AliasID: 0
+  Index: 6
+  Flags: []
+  StartPhase: 2
+  EndPhase: 2
+  HNAM:
+    Aliases:
+    - -2
+  DialogueTargetActor: 0
+  DialogueList:
+  - PlayerChoice: 000853:AstridCrew.esm
+    NpcResponse: 000854:AstridCrew.esm
+  - PlayerChoice: 000855:AstridCrew.esm
+    NpcResponse: 000856:AstridCrew.esm
+  - PlayerChoice: 000857:AstridCrew.esm
+    NpcResponse: 000858:AstridCrew.esm
+- MutagenObjectType: PlayerDialogueSceneAction
+  Name: ''
+  AliasID: 0
+  Index: 7
+  Flags: []
+  StartPhase: 3
+  EndPhase: 3
+  HNAM:
+    Aliases:
+    - -2
+  DialogueTargetActor: 0
+  DialogueList:
+  - PlayerChoice: 000845:AstridCrew.esm
+    NpcResponse: 000851:AstridCrew.esm
+  - PlayerChoice: 000852:AstridCrew.esm
+    NpcResponse: 000859:AstridCrew.esm
+  - PlayerChoice: 00085A:AstridCrew.esm
+    NpcResponse: 00085B:AstridCrew.esm
+Quest: 000803:AstridCrew.esm
+LastActionIndex: 9
+VNAM: 0x0300000003000000030000000300000003000000
+BOLV: '[]'
+Index: 11
+SCPI: 0x0A00

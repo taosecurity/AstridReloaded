@@ -1,0 +1,16 @@
+FormKey: 000B8B:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000B8C:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 13730493
+  ResponseText:
+    TargetLanguage: English
+    Value: I'll drink to this victory.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low

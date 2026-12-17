@@ -1,0 +1,17 @@
+FormKey: 000C69:AstridCrew.esm
+FormVersion: 555
+Flags:
+  Flags: 2
+DialogGroup: 000C70:AstridCrew.esm
+Responses:
+- Emotion: None
+  WEMFile: 9255981
+  EmotionOut: 5.6000004
+  ResponseText:
+    TargetLanguage: English
+    Value: Hazards aplenty here, and I'm not talking about myself.
+  ScriptNotes: ''
+  Edits: ''
+  AlternateLipText: ''
+StartScenePhase: ''
+SubtitlePriority: Low
