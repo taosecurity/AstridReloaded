@@ -23,7 +23,7 @@ These are the ways you can hire Astrid, speak with her, and sell her your prison
 - **Without enough credits, "I can't afford you right now" ends the talk politely.**
 - **Once hired, she acts like any other crew member.** She can follow you, or wait, and you can assign her to your ship or to an outpost.
 - **Her dialogue menu shows only the topics you haven't discussed yet, in the order her story opens up.** Topics include why she left Ryujin, her methods, her past, her red lines, and her plans for Ryujin.
-- **"Let's go back over something you told me."** This option opens a second menu where you can ask her again about anything you've already talked through, so none of her "we've been through this" lines are lost.
+- **"Let's go back over something you told me."** This option opens a second menu where you can ask her again about five talks you've finished. They are why she left Ryujin, her methods, killing, her past work, and her red lines. Her other talks play once.
 - **"I know who you are. Ryujin sent me to kill you..."** This line in the first meeting shows for players who are members of Ryujin Industries.
 - **Selling prisoners with Useful Brigs.** With Korodic's **[Useful Brigs](https://www.nexusmods.com/starfield/mods/8139)** installed, her dialogue menu has a new line that appears after you hire her: "I've got prisoners in the brig. Interested?" She buys every prisoner in your ship's brig, of any kind.
 - **She pays the higher of the two prices that Useful Brigs' buyers of any prisoner offer, the Crimson Fleet's and the Red Mile's options.** The choice shows how many prisoners you're handing over and what she will pay.
